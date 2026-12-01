@@ -11036,8 +11036,8 @@
         "przemienniki_net": {
             "qra": "GB3UL",
             "id": "9044163",
-            "hash": "0cfc1d3c429bda77f7b3ebed98030f94",
-            "updated": "2026-06-17 00:37:20",
+            "hash": "86519eab280b75df6cff613d6a391116",
+            "updated": "2026-11-22 21:50:08",
             "statusInt": "1",
             "status": "WORKING",
             "modeInt": "36",
@@ -11051,8 +11051,10 @@
             "location_locator": "IO74CO",
             "location_latitude": "54.620000",
             "location_longitude": "-5.820000",
-            "activationInt": "4",
-            "activation": "CARRIER",
+            "activationInt": "256",
+            "activation": "CTCSS",
+            "ctcss_rx": "110.9",
+            "ctcss_tx": "110.9",
             "link": "https://przemienniki.net/przemienniki/70cm/GB3UL",
             "source": "manual"
         }
@@ -44515,6 +44517,33 @@
             "Longitude": "21.068521",
             "QTH": "Serock",
             "Locator": "KO02MM"
+        },
+        "UKE_club_devices": {
+            "number": "DC.WLA.5101.1151.2026.3",
+            "valid_to": "2036-11-04",
+            "call_sign": "SR0CK",
+            "category": "Kategoria5",
+            "transmitter_power": "15",
+            "name_type_station": "AnalogowyPrzemiennikFM",
+            "emission": "",
+            "input_frequency": "431.4625, 29.59",
+            "output_frequency": "439.0625, 29.69",
+            "applicant_name": "Stowarzyszenie Radiowe\"FM-POLAND\"",
+            "applicant_city": "Serock",
+            "applicant_street": "ul. Mickiewicza",
+            "applicant_house": "13",
+            "applicant_number": "",
+            "enduser_name": "",
+            "enduser_city": "",
+            "enduser_street": "",
+            "enduser_house": "",
+            "enduser_number": "",
+            "station_city": "Serock",
+            "station_street": "ul. Pu³tuska",
+            "station_house": "35",
+            "station_number": "",
+            "lat": "",
+            "lng": ""
         }
     },
     "SR0DN": {
@@ -44612,6 +44641,18 @@
             "Longitude": "21.060421",
             "QTH": "Serock",
             "Locator": "KO02MM"
+        },
+        "UKE_individual_devices": {
+            "number": "DC.WLA.5101.1152.2026.5",
+            "valid_to": "2036-11-10",
+            "call_sign": "SR0DZ",
+            "category": "Kategoria5",
+            "transmitter_power": "15",
+            "name_type_station": "PrzekaznikAPRS, AnalogowyPrzemiennikFM",
+            "emission": "",
+            "input_frequency": "431.9375, 144.8",
+            "output_frequency": "439.5375, 144.8",
+            "station_location": "Serock"
         }
     },
     "SR0GOL": {
@@ -44849,6 +44890,18 @@
             "Longitude": "14.547729",
             "QTH": "Szczecin",
             "Locator": "JO73GK"
+        },
+        "UKE_individual_devices": {
+            "number": "DC.WLA.5101.1161.2026.5",
+            "valid_to": "2036-11-09",
+            "call_sign": "SR1ASR",
+            "category": "Kategoria5",
+            "transmitter_power": "15",
+            "name_type_station": "CyfrowyPrzemiennik",
+            "emission": "",
+            "input_frequency": "431.025",
+            "output_frequency": "438.625",
+            "station_location": "Szczecin"
         }
     },
     "SR1BAR": {
@@ -48221,8 +48274,8 @@
             "Locator": "JO94II"
         },
         "UKE_individual_devices": {
-            "number": "DC.WML.5101.4038.2021.2",
-            "valid_to": "2026-12-24",
+            "number": "DC.WLA.5101.1079.2026.2",
+            "valid_to": "2036-12-25",
             "call_sign": "SR2GDD",
             "category": "Kategoria5",
             "transmitter_power": "15",
@@ -48876,16 +48929,16 @@
             "Locator": "JO82WW"
         },
         "UKE_individual_devices": {
-            "number": "DC.WML.5101.3860.2021.2",
-            "valid_to": "2026-11-16",
+            "number": "DC.WLA.5101.581.2026.4",
+            "valid_to": "2036-11-16",
             "call_sign": "SR2J",
             "category": "Kategoria5",
-            "transmitter_power": "",
+            "transmitter_power": "15",
             "name_type_station": "AnalogowyPrzemiennikFM",
             "emission": "",
-            "input_frequency": "145.15",
-            "output_frequency": "145.75",
-            "station_location": "Jab³owo Pa³uckie"
+            "input_frequency": "145.0625, 144.9875",
+            "output_frequency": "145.6625, 145.5875",
+            "station_location": "Jab³owo Pa³uckie "
         }
     },
     "SR2JJ": {
@@ -49058,6 +49111,33 @@
             "Longitude": "18.111871",
             "QTH": "Wiezyca",
             "Locator": "JO94BF"
+        },
+        "UKE_club_devices": {
+            "number": "DC.WML.5101.4134.2026.2",
+            "valid_to": "2036-08-23",
+            "call_sign": "SR2KU",
+            "category": "Kategoria5",
+            "transmitter_power": "15",
+            "name_type_station": "AnalogowyPrzemiennikFM",
+            "emission": "",
+            "input_frequency": "431.825",
+            "output_frequency": "439.425",
+            "applicant_name": "Polski Zwi¹zek Krótkofalowców",
+            "applicant_city": "Warszawa",
+            "applicant_street": "ul. Augustyna Kordeckiego",
+            "applicant_house": "66",
+            "applicant_number": "U1",
+            "enduser_name": "",
+            "enduser_city": "",
+            "enduser_street": "",
+            "enduser_house": "",
+            "enduser_number": "",
+            "station_city": "Szymbark",
+            "station_street": "",
+            "station_house": "",
+            "station_number": "",
+            "lat": "",
+            "lng": ""
         }
     },
     "SR2KW": {
@@ -53976,13 +54056,13 @@
         "przemienniki_net": {
             "qra": "SR4BI",
             "id": "9044985",
-            "hash": "c49a566b10e1626ccad0514e2b11f09f",
-            "updated": "2026-07-05 20:47:24",
+            "hash": "735ad7af5d7c88975bae2349c0984142",
+            "updated": "2026-11-10 21:31:49",
             "statusInt": "1",
             "status": "WORKING",
             "licenseExpiryDate": "2028-08-20",
-            "modeInt": "4",
-            "mode": "FM",
+            "modeInt": "1028",
+            "mode": "MOTOTRBO",
             "bandInt": "16384",
             "band": "70CM",
             "qrg_rx": "430.8625",
@@ -53992,7 +54072,7 @@
             "location_locator": "KO13NA",
             "location_latitude": "53.015542",
             "location_longitude": "23.135219",
-            "activationInt": "256",
+            "activationInt": "260",
             "activation": "CTCSS",
             "ctcss_rx": "67.0",
             "ctcss_tx": "67.0",
@@ -60993,8 +61073,8 @@
             "Locator": "KO02IE"
         },
         "UKE_individual_devices": {
-            "number": "DC.WML.5101.3894.2021.2",
-            "valid_to": "2026-11-17",
+            "number": "DC.WLA.5101.1232.2026.2",
+            "valid_to": "2036-11-18",
             "call_sign": "SR5WD",
             "category": "Kategoria5",
             "transmitter_power": "15",
@@ -62088,49 +62168,6 @@
             "lng": ""
         }
     },
-    "SR6DA": {
-        "przemienniki_net": {
-            "qra": "SR6DA",
-            "id": "9045710",
-            "hash": "6f495d5717ba7db191059d61eb335b3e",
-            "updated": "2026-06-17 00:37:21",
-            "statusInt": "1",
-            "status": "WORKING",
-            "licenseExpiryDate": "2026-06-10",
-            "modeInt": "4",
-            "mode": "FM",
-            "bandInt": "16384",
-            "band": "70CM",
-            "qrg_rx": "431.5375",
-            "qrg_tx": "439.1375",
-            "country": "pl",
-            "qth": "Dalachow",
-            "location_locator": "JO91GB",
-            "location_latitude": "51.077817",
-            "location_longitude": "18.571536",
-            "activationInt": "4",
-            "activation": "CARRIER",
-            "trxPower": "15",
-            "link": "https://przemienniki.net/przemienniki/70cm/SR6DA",
-            "source": "manual"
-        },
-        "przemienniki_eu": {
-            "Callsign": "SR6DA",
-            "Modes": "fm",
-            "TX Frequency": "439.1375",
-            "TX CTCSS": "",
-            "RX Frequency": "431.5375",
-            "RX CTCSS": "",
-            "RX 1750": "",
-            "Duplex": "-",
-            "Offset": "7.6",
-            "Status": "working",
-            "Latitude": "51.077817",
-            "Longitude": "18.571536",
-            "QTH": "Dalachow",
-            "Locator": "JO91GB"
-        }
-    },
     "SR6DJG": {
         "przemienniki_net": {
             "qra": "SR6DJG",
@@ -62323,49 +62360,6 @@
             "input_frequency": "431.875",
             "output_frequency": "439.475",
             "station_location": "K³odzko"
-        }
-    },
-    "SR6DL": {
-        "przemienniki_net": {
-            "qra": "SR6DL",
-            "id": "9045709",
-            "hash": "7ddb49dbd022ad19e4e4aaeb1e8f3150",
-            "updated": "2026-06-17 00:37:21",
-            "statusInt": "2",
-            "status": "DISABLED",
-            "licenseExpiryDate": "2026-06-10",
-            "modeInt": "4",
-            "mode": "FM",
-            "bandInt": "4096",
-            "band": "2M",
-            "qrg_rx": "144.975",
-            "qrg_tx": "144.975",
-            "country": "pl",
-            "qth": "Dalachow",
-            "location_locator": "JO91GB",
-            "location_latitude": "51.078464",
-            "location_longitude": "18.571192",
-            "activationInt": "4",
-            "activation": "CARRIER",
-            "trxPower": "15",
-            "link": "https://przemienniki.net/przemienniki/2m/SR6DL",
-            "source": "manual"
-        },
-        "przemienniki_eu": {
-            "Callsign": "SR6DL",
-            "Modes": "fm",
-            "TX Frequency": "144.975",
-            "TX CTCSS": "",
-            "RX Frequency": "144.975",
-            "RX CTCSS": "",
-            "RX 1750": "",
-            "Duplex": "",
-            "Offset": "0",
-            "Status": "off",
-            "Latitude": "51.078464",
-            "Longitude": "18.571192",
-            "QTH": "Dalachow",
-            "Locator": "JO91GB"
         }
     },
     "SR6DMO": {
@@ -63671,6 +63665,18 @@
             "Longitude": "16.567286",
             "QTH": "Nowa Ruda-Slupiec",
             "Locator": "JO80GM"
+        },
+        "UKE_individual_devices": {
+            "number": "DC.WLA.5101.571.2026.2",
+            "valid_to": "2036-09-16",
+            "call_sign": "SR6NR",
+            "category": "Kategoria5",
+            "transmitter_power": "15",
+            "name_type_station": "PrzemiennikFMDV",
+            "emission": "",
+            "input_frequency": "431.825",
+            "output_frequency": "439.425",
+            "station_location": "Nowa Ruda"
         }
     },
     "SR6OA": {
@@ -66824,18 +66830,6 @@
             "Longitude": "19.619306",
             "QTH": "Plichtow",
             "Locator": "JO91TT"
-        },
-        "UKE_individual_devices": {
-            "number": "DC.WML.5101.3893.2021.2",
-            "valid_to": "2026-11-17",
-            "call_sign": "SR7LDY",
-            "category": "Kategoria5",
-            "transmitter_power": "15",
-            "name_type_station": "CyfrowyPrzemiennik",
-            "emission": "",
-            "input_frequency": "145.1375",
-            "output_frequency": "145.7375",
-            "station_location": "Plichtów"
         }
     },
     "SR7LDZ": {
@@ -69396,33 +69390,6 @@
             "Longitude": "22.78165",
             "QTH": "Chotycze / Losice",
             "Locator": "KO12JE"
-        },
-        "UKE_club_devices": {
-            "number": "DC.WML.5101.3887.2021.2",
-            "valid_to": "2026-11-17",
-            "call_sign": "SR8BP",
-            "category": "Kategoria5",
-            "transmitter_power": "15",
-            "name_type_station": "AnalogowyPrzemiennikFM",
-            "emission": "",
-            "input_frequency": "431.05",
-            "output_frequency": "438.65",
-            "applicant_name": "Polski Zwi¹zek Krótkofalowców",
-            "applicant_city": "Warszawa",
-            "applicant_street": "ul. Augustyna Kordeckiego",
-            "applicant_house": "66",
-            "applicant_number": "U1",
-            "enduser_name": "",
-            "enduser_city": "",
-            "enduser_street": "",
-            "enduser_house": "",
-            "enduser_number": "",
-            "station_city": "Chotycze",
-            "station_street": "",
-            "station_house": "",
-            "station_number": "",
-            "lat": "",
-            "lng": ""
         }
     },
     "SR8CH": {
@@ -69512,33 +69479,6 @@
             "Longitude": "22.78165",
             "QTH": "Chotycze / Losice",
             "Locator": "KO12JE"
-        },
-        "UKE_club_devices": {
-            "number": "DC.WML.5101.3888.2021.2",
-            "valid_to": "2026-11-17",
-            "call_sign": "SR8D",
-            "category": "Kategoria5",
-            "transmitter_power": "15",
-            "name_type_station": "AnalogowyPrzemiennikFM",
-            "emission": "",
-            "input_frequency": "145.05",
-            "output_frequency": "145.65",
-            "applicant_name": "Polski Zwi¹zek Krótkofalowców",
-            "applicant_city": "Warszawa",
-            "applicant_street": "ul. Augustyna Kordeckiego",
-            "applicant_house": "66",
-            "applicant_number": "U1",
-            "enduser_name": "",
-            "enduser_city": "",
-            "enduser_street": "",
-            "enduser_house": "",
-            "enduser_number": "",
-            "station_city": "Chotycze",
-            "station_street": "",
-            "station_house": "",
-            "station_number": "",
-            "lat": "",
-            "lng": ""
         }
     },
     "SR8DE": {
@@ -69819,33 +69759,6 @@
             "Longitude": "22.78165",
             "QTH": "Chotycze - RTCN Losice",
             "Locator": "KO12JE"
-        },
-        "UKE_club_devices": {
-            "number": "DC.WML.5101.3889.2021.2",
-            "valid_to": "2026-11-17",
-            "call_sign": "SR8DMR",
-            "category": "Kategoria5",
-            "transmitter_power": "15",
-            "name_type_station": "CyfrowyPrzemiennik",
-            "emission": "",
-            "input_frequency": "431.2375",
-            "output_frequency": "438.8375",
-            "applicant_name": "Polski Zwi¹zek Krótkofalowców",
-            "applicant_city": "Warszawa",
-            "applicant_street": "ul. Augustyna Kordeckiego",
-            "applicant_house": "66",
-            "applicant_number": "U1",
-            "enduser_name": "",
-            "enduser_city": "",
-            "enduser_street": "",
-            "enduser_house": "",
-            "enduser_number": "",
-            "station_city": "Chotycze",
-            "station_street": "",
-            "station_house": "",
-            "station_number": "",
-            "lat": "",
-            "lng": ""
         }
     },
     "SR8DRL": {
@@ -70579,32 +70492,17 @@
             "QTH": "Jaslo - Gora Liwocz",
             "Locator": "KN09QT"
         },
-        "UKE_club_devices": {
-            "number": "DC.WML.5101.3886.2021.3",
-            "valid_to": "2026-11-17",
+        "UKE_individual_devices": {
+            "number": "DC.WLA.5101.1096.2026.4",
+            "valid_to": "2036-11-10",
             "call_sign": "SR8JS",
             "category": "Kategoria5",
-            "transmitter_power": "10",
+            "transmitter_power": "15",
             "name_type_station": "AnalogowyPrzemiennikFM",
             "emission": "",
             "input_frequency": "431.2",
             "output_frequency": "438.8",
-            "applicant_name": "Polski Zwi¹zek Krótkofalowców",
-            "applicant_city": "Warszawa",
-            "applicant_street": "ul. Augustyna Kordeckiego",
-            "applicant_house": "66",
-            "applicant_number": "U1",
-            "enduser_name": "",
-            "enduser_city": "",
-            "enduser_street": "",
-            "enduser_house": "",
-            "enduser_number": "",
-            "station_city": "Brzyska",
-            "station_street": "",
-            "station_house": "",
-            "station_number": "",
-            "lat": "",
-            "lng": ""
+            "station_location": "Brzyska"
         }
     },
     "SR8K": {
@@ -71053,15 +70951,15 @@
             "Locator": "KO11HA"
         },
         "UKE_club_devices": {
-            "number": "DC.WML.5101.3779.2021.2",
-            "valid_to": "2026-11-12",
+            "number": "DC.WLA.5101.1001.2026.2",
+            "valid_to": "2036-11-12",
             "call_sign": "SR8LBD",
             "category": "Kategoria5",
             "transmitter_power": "15",
             "name_type_station": "AnalogowyPrzemiennikFM",
             "emission": "",
-            "input_frequency": "430.975, 145.075",
-            "output_frequency": "438.575, 145.675",
+            "input_frequency": "145.075, 430.975",
+            "output_frequency": "145.675, 438.575",
             "applicant_name": "Polski Zwi¹zek Krótkofalowców",
             "applicant_city": "Warszawa",
             "applicant_street": "ul. Augustyna Kordeckiego",
@@ -71073,7 +70971,7 @@
             "enduser_house": "",
             "enduser_number": "",
             "station_city": "Krzczonów",
-            "station_street": "",
+            "station_street": "RTCN Lublin Bo¿y Dar",
             "station_house": "",
             "station_number": "",
             "lat": "",
@@ -72122,10 +72020,10 @@
         "przemienniki_net": {
             "qra": "SR8R",
             "id": "2604638",
-            "hash": "bf53d63434d300194580ae92c3cd7200",
-            "updated": "2026-06-17 00:37:21",
-            "statusInt": "1",
-            "status": "WORKING",
+            "hash": "736c02bafda00d3d85f7f45f3eec90b8",
+            "updated": "2026-11-10 21:31:24",
+            "statusInt": "2",
+            "status": "DISABLED",
             "licenseExpiryDate": "2028-05-19",
             "modeInt": "4",
             "mode": "FM",
@@ -72135,9 +72033,9 @@
             "qrg_tx": "145.675",
             "country": "pl",
             "qth": "Rzeszow",
-            "location_locator": "KO00XB",
-            "location_latitude": "50.048852",
-            "location_longitude": "21.978431",
+            "location_locator": "KO10DB",
+            "location_latitude": "50.077909",
+            "location_longitude": "22.298234",
             "activationInt": "256",
             "activation": "CTCSS",
             "ctcss_rx": "71.9",
@@ -72358,18 +72256,6 @@
             "Longitude": "21.941145",
             "QTH": "Boguchwala",
             "Locator": "KN09XX"
-        },
-        "UKE_individual_devices": {
-            "number": "DC.WML.5101.6636.2024.2",
-            "valid_to": "2026-11-18",
-            "call_sign": "SR8RSC",
-            "category": "Kategoria5",
-            "transmitter_power": "15",
-            "name_type_station": "PrzekaznikAPRS, AnalogowyPrzemiennikATV, AnalogowyPrzemiennikFM",
-            "emission": "",
-            "input_frequency": "434.855, 144.8, 431.6785, 145.2875",
-            "output_frequency": "434.855, 144.8, 439.275, 145.2875",
-            "station_location": "Boguchwa³a"
         }
     },
     "SR8RW": {
@@ -73113,45 +72999,18 @@
             "Longitude": "22.78165",
             "QTH": "Chotycze - RTCN Losice",
             "Locator": "KO12JE"
-        },
-        "UKE_club_devices": {
-            "number": "DC.WML.5101.3890.2021.2",
-            "valid_to": "2026-11-17",
-            "call_sign": "SR8UVB",
-            "category": "Kategoria5",
-            "transmitter_power": "15",
-            "name_type_station": "PrzemiennikFMDV",
-            "emission": "",
-            "input_frequency": "431.8125",
-            "output_frequency": "439.4125",
-            "applicant_name": "Polski Zwi¹zek Krótkofalowców",
-            "applicant_city": "Warszawa",
-            "applicant_street": "ul. Augustyna Kordeckiego",
-            "applicant_house": "66",
-            "applicant_number": "U1",
-            "enduser_name": "",
-            "enduser_city": "",
-            "enduser_street": "",
-            "enduser_house": "",
-            "enduser_number": "",
-            "station_city": "Chotycze",
-            "station_street": "",
-            "station_house": "",
-            "station_number": "",
-            "lat": "",
-            "lng": ""
         }
     },
     "SR8UVC": {
         "przemienniki_net": {
             "qra": "SR8UVC",
             "id": "9043542",
-            "hash": "8c4f30938375f011eb3d9026dcdceff2",
-            "updated": "2026-10-25 14:43:23",
+            "hash": "6a798ec776bf5d54f03ba28b9e1307d7",
+            "updated": "2026-11-29 22:15:53",
             "statusInt": "1",
             "status": "WORKING",
             "licenseExpiryDate": "2027-06-15",
-            "modeInt": "5152",
+            "modeInt": "5156",
             "mode": "C4FM",
             "bandInt": "16384",
             "band": "70CM",
@@ -73162,7 +73021,10 @@
             "location_locator": "KO12QA",
             "location_latitude": "52.001746",
             "location_longitude": "23.359536",
-            "activationInt": "0",
+            "activationInt": "256",
+            "activation": "CTCSS",
+            "ctcss_rx": "103.5",
+            "ctcss_tx": "103.5",
             "trxPower": "15",
             "link": "https://przemienniki.net/przemienniki/70cm/SR8UVC",
             "source": "manual"
@@ -73184,15 +73046,15 @@
             "Locator": "KO12NB"
         },
         "UKE_individual_devices": {
-            "number": "DC.WML.5101.2695.2022.2",
-            "valid_to": "2027-06-15",
+            "number": "DC.WLA.5101.1283.2026.2",
+            "valid_to": "2032-06-15",
             "call_sign": "SR8UVC",
             "category": "Kategoria5",
             "transmitter_power": "15",
             "name_type_station": "CyfrowyPrzemiennik",
             "emission": "",
-            "input_frequency": "430.95, 431.95",
-            "output_frequency": "438.55, 439.55",
+            "input_frequency": "144.175, 431.95, 430.95",
+            "output_frequency": "145.775, 439.55, 438.55",
             "station_location": "Choty³ów"
         }
     },
@@ -73646,18 +73508,6 @@
             "Longitude": "22.187133",
             "QTH": "Pulawy",
             "Locator": "KO11CI"
-        },
-        "UKE_individual_devices": {
-            "number": "DC.WML.5101.3438.2021.2",
-            "valid_to": "2026-10-24",
-            "call_sign": "SR8X",
-            "category": "Kategoria5",
-            "transmitter_power": "15",
-            "name_type_station": "AnalogowyPrzemiennikFM",
-            "emission": "",
-            "input_frequency": "145.1",
-            "output_frequency": "145.7",
-            "station_location": "Olszowiec"
         }
     },
     "SR8Y": {
@@ -74102,33 +73952,6 @@
             "Longitude": "19.22477",
             "QTH": "Gora Zar",
             "Locator": "JN99OS"
-        },
-        "UKE_club_devices": {
-            "number": "DC.WML.5101.3457.2021.2",
-            "valid_to": "2026-11-08",
-            "call_sign": "SR9ASR",
-            "category": "Kategoria5",
-            "transmitter_power": "15",
-            "name_type_station": "CyfrowyPrzemiennik",
-            "emission": "",
-            "input_frequency": "430.7",
-            "output_frequency": "438.3",
-            "applicant_name": "Centrum Integracji i Rozwoju Regionalnego",
-            "applicant_city": "Wola",
-            "applicant_street": "ul. Przemys³owa",
-            "applicant_house": "6",
-            "applicant_number": "412",
-            "enduser_name": "",
-            "enduser_city": "",
-            "enduser_street": "",
-            "enduser_house": "",
-            "enduser_number": "",
-            "station_city": "Miêdzybrodzie ¯ywieckie",
-            "station_street": "ul. Górska",
-            "station_house": "6",
-            "station_number": "",
-            "lat": "",
-            "lng": ""
         }
     },
     "SR9B": {
@@ -76728,33 +76551,6 @@
             "Longitude": "20.385038",
             "QTH": "Pasierbiec",
             "Locator": "KN09ES"
-        },
-        "UKE_club_devices": {
-            "number": "DC.WML.5101.3892.2021.2",
-            "valid_to": "2026-11-17",
-            "call_sign": "SR9LI",
-            "category": "Kategoria5",
-            "transmitter_power": "15",
-            "name_type_station": "AnalogowyPrzemiennikFM",
-            "emission": "",
-            "input_frequency": "431.075",
-            "output_frequency": "438.675",
-            "applicant_name": "Polski Zwi¹zek Krótkofalowców",
-            "applicant_city": "Warszawa",
-            "applicant_street": "ul. Augustyna Kordeckiego",
-            "applicant_house": "66",
-            "applicant_number": "U1",
-            "enduser_name": "",
-            "enduser_city": "",
-            "enduser_street": "",
-            "enduser_house": "",
-            "enduser_number": "",
-            "station_city": "Pasierbiec",
-            "station_street": "",
-            "station_house": "54",
-            "station_number": "",
-            "lat": "",
-            "lng": ""
         }
     },
     "SR9LK": {
@@ -76827,6 +76623,18 @@
             "trxPower": "1",
             "link": "https://przemienniki.net/przemienniki/2m/SR9MEZ",
             "source": "manual"
+        },
+        "UKE_individual_devices": {
+            "number": "DC.WLA.5101.924.2026.3",
+            "valid_to": "2036-10-16",
+            "call_sign": "SR9MEZ",
+            "category": "Kategoria5",
+            "transmitter_power": "15",
+            "name_type_station": "PrzemiennikFMDV",
+            "emission": "",
+            "input_frequency": "431.4875, 144.9875",
+            "output_frequency": "439.0875, 145.5875",
+            "station_location": "Kamienica"
         }
     },
     "SR9NJ": {
@@ -78695,22 +78503,23 @@
     "SR9TG": {
         "przemienniki_net": {
             "qra": "SR9TG",
-            "id": "9044991",
-            "hash": "7ceee5b46332cb4311784030b7d4f3b8",
-            "updated": "2026-07-05 20:47:24",
-            "statusInt": "2",
-            "status": "DISABLED",
+            "id": "2009044991",
+            "hash": "770a52b70ce87317b8c9b5f95f228c73",
+            "updated": "2026-11-29 22:16:18",
+            "statusInt": "1",
+            "status": "WORKING",
+            "licenseExpiryDate": "2036-10-02",
             "modeInt": "4",
             "mode": "FM",
-            "bandInt": "4096",
-            "band": "2M",
-            "qrg_rx": "145.0125",
-            "qrg_tx": "145.6125",
+            "bandInt": "16384",
+            "band": "70CM",
+            "qrg_rx": "431.2375",
+            "qrg_tx": "438.8375",
             "country": "pl",
             "qth": "Tarnowskie Góry",
             "location_locator": "JO90KK",
-            "location_latitude": "0.000000",
-            "location_longitude": "0.000000",
+            "location_latitude": "50.439796",
+            "location_longitude": "18.871422",
             "activationInt": "256",
             "activation": "CTCSS",
             "ctcss_rx": "71.9",
@@ -79935,6 +79744,18 @@
             "Longitude": "20.998049",
             "QTH": "Tarnow",
             "Locator": "KO00LA"
+        },
+        "UKE_individual_devices": {
+            "number": "DC.WLA.5101.1054.2026.5",
+            "valid_to": "2036-10-27",
+            "call_sign": "SR9VO",
+            "category": "Kategoria5",
+            "transmitter_power": "15",
+            "name_type_station": "AnalogowyPrzemiennikFM",
+            "emission": "",
+            "input_frequency": "431.475",
+            "output_frequency": "439.075",
+            "station_location": "Tarnów"
         }
     },
     "SR9VRJ": {
@@ -81786,6 +81607,42 @@
             "station_location": "Krze Du¿e"
         }
     },
+    "SR6DA": {
+        "przemienniki_eu": {
+            "Callsign": "SR6DA",
+            "Modes": "fm",
+            "TX Frequency": "439.1375",
+            "TX CTCSS": "",
+            "RX Frequency": "431.5375",
+            "RX CTCSS": "",
+            "RX 1750": "",
+            "Duplex": "-",
+            "Offset": "7.6",
+            "Status": "working",
+            "Latitude": "51.077817",
+            "Longitude": "18.571536",
+            "QTH": "Dalachow",
+            "Locator": "JO91GB"
+        }
+    },
+    "SR6DL": {
+        "przemienniki_eu": {
+            "Callsign": "SR6DL",
+            "Modes": "fm",
+            "TX Frequency": "144.975",
+            "TX CTCSS": "",
+            "RX Frequency": "144.975",
+            "RX CTCSS": "",
+            "RX 1750": "",
+            "Duplex": "",
+            "Offset": "0",
+            "Status": "off",
+            "Latitude": "51.078464",
+            "Longitude": "18.571192",
+            "QTH": "Dalachow",
+            "Locator": "JO91GB"
+        }
+    },
     "SR9S": {
         "przemienniki_eu": {
             "Callsign": "SR9S",
@@ -81802,64 +81659,6 @@
             "Longitude": "19.106255",
             "QTH": "Wola",
             "Locator": "JO90NA"
-        }
-    },
-    "SR8NWF": {
-        "UKE_club_devices": {
-            "number": "DC.WML.5101.3885.2021.3",
-            "valid_to": "2026-11-17",
-            "call_sign": "SR8NWF",
-            "category": "Kategoria5",
-            "transmitter_power": "10",
-            "name_type_station": "PrzekaznikAPRS",
-            "emission": "",
-            "input_frequency": "144.8",
-            "output_frequency": "144.8",
-            "applicant_name": "Polski Zwi¹zek Krótkofalowców",
-            "applicant_city": "Warszawa",
-            "applicant_street": "ul. Augustyna Kordeckiego",
-            "applicant_house": "66",
-            "applicant_number": "U1",
-            "enduser_name": "",
-            "enduser_city": "",
-            "enduser_street": "",
-            "enduser_house": "",
-            "enduser_number": "",
-            "station_city": "Brzyska",
-            "station_street": "",
-            "station_house": "",
-            "station_number": "",
-            "lat": "",
-            "lng": ""
-        }
-    },
-    "SR2KG": {
-        "UKE_club_devices": {
-            "number": "DC.WML.5101.3891.2021.2",
-            "valid_to": "2026-11-17",
-            "call_sign": "SR2KG",
-            "category": "Kategoria5",
-            "transmitter_power": "10",
-            "name_type_station": "PrzekaznikAPRS",
-            "emission": "",
-            "input_frequency": "144.8",
-            "output_frequency": "144.8",
-            "applicant_name": "Polski Zwi¹zek Krótkofalowców",
-            "applicant_city": "Warszawa",
-            "applicant_street": "ul. Augustyna Kordeckiego",
-            "applicant_house": "66",
-            "applicant_number": "U1",
-            "enduser_name": "",
-            "enduser_city": "",
-            "enduser_street": "",
-            "enduser_house": "",
-            "enduser_number": "",
-            "station_city": "Krzywogoniec",
-            "station_street": "",
-            "station_house": "20B",
-            "station_number": "",
-            "lat": "",
-            "lng": ""
         }
     },
     "SR3NZG": {
@@ -85342,6 +85141,93 @@
             "lng": ""
         }
     },
+    "SR5RW": {
+        "UKE_club_devices": {
+            "number": "DC.WLA.5101.674.2026.3",
+            "valid_to": "2036-09-22",
+            "call_sign": "SR5RW",
+            "category": "Kategoria5",
+            "transmitter_power": "10",
+            "name_type_station": "CyfrowyPrzemiennik",
+            "emission": "",
+            "input_frequency": "431.875",
+            "output_frequency": "439.475",
+            "applicant_name": "Ochotnicza Stra¿ Po¿arna URSUS",
+            "applicant_city": "Warszawa",
+            "applicant_street": "ul. Rynkowa",
+            "applicant_house": "8",
+            "applicant_number": "",
+            "enduser_name": "",
+            "enduser_city": "",
+            "enduser_street": "",
+            "enduser_house": "",
+            "enduser_number": "",
+            "station_city": "Warszawa",
+            "station_street": "ul. Rynkowa",
+            "station_house": "8",
+            "station_number": "",
+            "lat": "",
+            "lng": ""
+        }
+    },
+    "SR5EH": {
+        "UKE_club_devices": {
+            "number": "DC.WLA.5101.675.2026.3",
+            "valid_to": "2036-09-22",
+            "call_sign": "SR5EH",
+            "category": "Kategoria5",
+            "transmitter_power": "10",
+            "name_type_station": "CyfrowyPrzemiennik",
+            "emission": "",
+            "input_frequency": "1270.3",
+            "output_frequency": "1298.3",
+            "applicant_name": "Ochotnicza Stra¿ Po¿arna URSUS",
+            "applicant_city": "Warszawa",
+            "applicant_street": "ul. Rynkowa",
+            "applicant_house": "8",
+            "applicant_number": "",
+            "enduser_name": "",
+            "enduser_city": "",
+            "enduser_street": "",
+            "enduser_house": "",
+            "enduser_number": "",
+            "station_city": "Warszawa",
+            "station_street": "ul. Rynkowa",
+            "station_house": "8",
+            "station_number": "",
+            "lat": "",
+            "lng": ""
+        }
+    },
+    "SR5DH": {
+        "UKE_club_devices": {
+            "number": "DC.WLA.5101.676.2026.3",
+            "valid_to": "2036-09-22",
+            "call_sign": "SR5DH",
+            "category": "Kategoria5",
+            "transmitter_power": "10",
+            "name_type_station": "CyfrowyPrzemiennik",
+            "emission": "",
+            "input_frequency": "1270.45",
+            "output_frequency": "1298.45",
+            "applicant_name": "Ochotnicza Stra¿ Po¿arna URSUS",
+            "applicant_city": "Warszawa",
+            "applicant_street": "ul. Rynkowa",
+            "applicant_house": "8",
+            "applicant_number": "",
+            "enduser_name": "",
+            "enduser_city": "",
+            "enduser_street": "",
+            "enduser_house": "",
+            "enduser_number": "",
+            "station_city": "Warszawa",
+            "station_street": "ul. Rynkowa",
+            "station_house": "8",
+            "station_number": "",
+            "lat": "",
+            "lng": ""
+        }
+    },
     "SR2LAS": {
         "UKE_club_devices": {
             "number": "DC.WLA.5101.703.2026.7",
@@ -85371,6 +85257,151 @@
             "lng": ""
         }
     },
+    "SR5WIN": {
+        "UKE_club_devices": {
+            "number": "DC.WLA.5101.953.2026.3",
+            "valid_to": "2036-10-19",
+            "call_sign": "SR5WIN",
+            "category": "Kategoria5",
+            "transmitter_power": "15",
+            "name_type_station": "CyfrowaStacjaWezlowa",
+            "emission": "",
+            "input_frequency": "144.925",
+            "output_frequency": "144.925",
+            "applicant_name": "Warszawski Oddzia³ Terenowy Polskiego Zwi¹zku Krótkofalowców",
+            "applicant_city": "Warszawa",
+            "applicant_street": "ul. Eugeniusza Lokajskiego",
+            "applicant_house": "22",
+            "applicant_number": "42",
+            "enduser_name": "",
+            "enduser_city": "",
+            "enduser_street": "",
+            "enduser_house": "",
+            "enduser_number": "",
+            "station_city": "Warszawa",
+            "station_street": "ul. Che³m¿yñska",
+            "station_house": "180",
+            "station_number": "",
+            "lat": "",
+            "lng": ""
+        }
+    },
+    "SR6VJG": {
+        "UKE_club_devices": {
+            "number": "DC.WLA.5101.971.2026.2",
+            "valid_to": "2036-10-20",
+            "call_sign": "SR6VJG",
+            "category": "Kategoria5",
+            "transmitter_power": "15",
+            "name_type_station": "Radiolatarnia",
+            "emission": "",
+            "input_frequency": "144.481",
+            "output_frequency": "144.481",
+            "applicant_name": "Polski Zwi¹zek Krótkofalowców",
+            "applicant_city": "Warszawa",
+            "applicant_street": "ul. Augustyna Kordeckiego",
+            "applicant_house": "66",
+            "applicant_number": "U1",
+            "enduser_name": "",
+            "enduser_city": "",
+            "enduser_street": "",
+            "enduser_house": "",
+            "enduser_number": "",
+            "station_city": "Je¿ów Sudecki",
+            "station_street": "ul. Szybowisko",
+            "station_house": "1",
+            "station_number": "",
+            "lat": "",
+            "lng": ""
+        }
+    },
+    "SR0HKS": {
+        "UKE_club_devices": {
+            "number": "DC.WLA.5101.1207.2026.2",
+            "valid_to": "2036-11-17",
+            "call_sign": "SR0HKS",
+            "category": "Kategoria5",
+            "transmitter_power": "15",
+            "name_type_station": "CyfrowaStacjaWezlowa, StacjaPogodowa, StacjaPogodowaAPRS",
+            "emission": "",
+            "input_frequency": "5.795, 5.725, 5.825, 5.815, 5.805, 5.79, 5.786, 5.78, 5.775, 5.75, 5.745, 5.74, 5.735, 5.73, 5.72, 5.715, 5.71, 5.705, 5.7, 5.695, 5.69, 5.685, 5.68, 2.447, 2.442, 2.397, 2.362, 2.357, 2.412, 2.437, 2.432, 2.427, 2.422, 2.417, 144.95, 144.8",
+            "output_frequency": "5.795, 5.725, 5.825, 5.815, 5.805, 5.79, 5.786, 5.78, 5.775, 5.75, 5.745, 5.74, 5.735, 5.73, 5.72, 5.715, 5.71, 5.705, 5.7, 5.695, 5.69, 5.685, 5.68, 2.447, 2.442, 2.397, 2.362, 2.357, 2.412, 2.437, 2.432, 2.427, 2.422, 2.417, 144.95, 144.8",
+            "applicant_name": "Polski Zwi¹zek Krótkofalowców",
+            "applicant_city": "Warszawa",
+            "applicant_street": "ul. Augustyna Kordeckiego",
+            "applicant_house": "66",
+            "applicant_number": "U1",
+            "enduser_name": "",
+            "enduser_city": "",
+            "enduser_street": "",
+            "enduser_house": "",
+            "enduser_number": "",
+            "station_city": "Kranik",
+            "station_street": "ul. G³êboka",
+            "station_house": "21",
+            "station_number": "",
+            "lat": "",
+            "lng": ""
+        }
+    },
+    "SR8HKS": {
+        "UKE_club_devices": {
+            "number": "DC.WLA.5101.1217.2026.4",
+            "valid_to": "2036-11-17",
+            "call_sign": "SR8HKS",
+            "category": "Kategoria5",
+            "transmitter_power": "15",
+            "name_type_station": "CyfrowaStacjaWezlowa, PrzekaznikAPRS",
+            "emission": "",
+            "input_frequency": "2.417, 144.8",
+            "output_frequency": "2.417, 144.8",
+            "applicant_name": "Polski Zwi¹zek Krótkofalowców",
+            "applicant_city": "Warszawa",
+            "applicant_street": "ul. Augustyna Kordeckiego",
+            "applicant_house": "66",
+            "applicant_number": "U1",
+            "enduser_name": "",
+            "enduser_city": "",
+            "enduser_street": "",
+            "enduser_house": "",
+            "enduser_number": "",
+            "station_city": "Kranik",
+            "station_street": "ul. Lubelska",
+            "station_house": "115",
+            "station_number": "",
+            "lat": "",
+            "lng": ""
+        }
+    },
+    "SR8HKF": {
+        "UKE_club_devices": {
+            "number": "DC.WLA.5101.1219.2026.3",
+            "valid_to": "2036-11-17",
+            "call_sign": "SR8HKF",
+            "category": "Kategoria5",
+            "transmitter_power": "15",
+            "name_type_station": "CyfrowaStacjaWezlowa, StacjaPogodowa, PrzekaznikAPRS",
+            "emission": "",
+            "input_frequency": "2.417, 144.95, 144.8",
+            "output_frequency": "2.417, 144.95, 144.8",
+            "applicant_name": "Polski Zwi¹zek Krótkofalowców",
+            "applicant_city": "Warszawa",
+            "applicant_street": "ul. Augustyna Kordeckiego",
+            "applicant_house": "66",
+            "applicant_number": "U1",
+            "enduser_name": "",
+            "enduser_city": "",
+            "enduser_street": "",
+            "enduser_house": "",
+            "enduser_number": "",
+            "station_city": "Kranik",
+            "station_street": "ul. Wyszyñskiego",
+            "station_house": "7",
+            "station_number": "",
+            "lat": "",
+            "lng": ""
+        }
+    },
     "SR9UAL": {
         "UKE_individual_devices": {
             "number": "DC.WML.5101.2914.2020.2",
@@ -85387,44 +85418,16 @@
     },
     "SR7A": {
         "UKE_individual_devices": {
-            "number": "DC.WML.5101.3481.2021.2",
-            "valid_to": "2026-12-23",
+            "number": "DC.WLA.5101.1069.2026.6",
+            "valid_to": "2036-12-24",
             "call_sign": "SR7A",
             "category": "Kategoria5",
             "transmitter_power": "5",
             "name_type_station": "PrzemiennikFMDV",
             "emission": "",
-            "input_frequency": "2392.25, 431.375, 433.8, 433.65, 432.5, 144.925, 144.8, 50.7",
-            "output_frequency": "2392.25, 438.975, 433.8, 433.65, 432.5, 144.925, 144.8, 50.7",
+            "input_frequency": "2392.25, 431.375, 434.855, 433.175, 432.5, 433.8, 433.65, 144.925, 144.8, 50.7",
+            "output_frequency": "2392.25, 438.975, 434.855, 433.175, 432.5, 433.8, 433.65, 144.925, 144.8, 50.7",
             "station_location": "Kielce"
-        }
-    },
-    "SR8DLB": {
-        "UKE_individual_devices": {
-            "number": "DC.WML.5101.3895.2021.2",
-            "valid_to": "2026-11-18",
-            "call_sign": "SR8DLB",
-            "category": "Kategoria5",
-            "transmitter_power": "15",
-            "name_type_station": "PrzekaznikAPRS",
-            "emission": "",
-            "input_frequency": "432.5, 144.8",
-            "output_frequency": "432.5, 144.8",
-            "station_location": "¯uków-Kolonia"
-        }
-    },
-    "SR5WOT": {
-        "UKE_individual_devices": {
-            "number": "DC.WML.5101.3896.2021.2",
-            "valid_to": "2026-11-18",
-            "call_sign": "SR5WOT",
-            "category": "Kategoria5",
-            "transmitter_power": "15",
-            "name_type_station": "StacjaPogodowaAPRS",
-            "emission": "",
-            "input_frequency": "144.8",
-            "output_frequency": "144.8",
-            "station_location": "Karczew"
         }
     },
     "SR8SDI": {
@@ -85471,8 +85474,8 @@
     },
     "SR9NRY": {
         "UKE_individual_devices": {
-            "number": "DC.WML.5101.344.2022.2",
-            "valid_to": "2027-02-07",
+            "number": "DC.WLA.5101.1277.2026.2",
+            "valid_to": "2037-02-08",
             "call_sign": "SR9NRY",
             "category": "Kategoria5",
             "transmitter_power": "15",
@@ -86465,7 +86468,7 @@
     },
     "SR9TZN": {
         "UKE_individual_devices": {
-            "number": "DC.WLA.5101.459.2026.3",
+            "number": "DC.WLA.5101.1191.2026.3",
             "valid_to": "2029-02-14",
             "call_sign": "SR9TZN",
             "category": "Kategoria5",
@@ -86474,7 +86477,7 @@
             "emission": "",
             "input_frequency": "430.6375",
             "output_frequency": "438.2375",
-            "station_location": "Bielsko-Bia³a"
+            "station_location": "Miko³ów"
         }
     },
     "SR2INO": {
@@ -86531,20 +86534,6 @@
             "input_frequency": "144.8",
             "output_frequency": "144.8",
             "station_location": "Rzeszów"
-        }
-    },
-    "SR1RES": {
-        "UKE_individual_devices": {
-            "number": "DC.WML.5101.5251.2024.2",
-            "valid_to": "2029-09-11",
-            "call_sign": "SR1RES",
-            "category": "Kategoria5",
-            "transmitter_power": "15",
-            "name_type_station": "PrzekaznikAPRS",
-            "emission": "",
-            "input_frequency": "144.8",
-            "output_frequency": "144.8",
-            "station_location": "Resko"
         }
     },
     "SR9RB": {
@@ -86811,6 +86800,20 @@
             "input_frequency": "431.325, 433.8, 432.5, 144.95, 144.85, 144.8, 144.6",
             "output_frequency": "431.325, 433.8, 432.5, 144.95, 144.85, 144.8, 144.6",
             "station_location": "Niedrzwica Du¿a"
+        }
+    },
+    "SR1RES": {
+        "UKE_individual_devices": {
+            "number": "DC.WML.5101.5251.2024.2",
+            "valid_to": "2029-09-11",
+            "call_sign": "SR1RES",
+            "category": "Kategoria5",
+            "transmitter_power": "15",
+            "name_type_station": "PrzekaznikAPRS",
+            "emission": "",
+            "input_frequency": "144.8",
+            "output_frequency": "144.8",
+            "station_location": "Resko"
         }
     },
     "SR1AD": {
@@ -88129,6 +88132,34 @@
             "station_location": "Goleniów"
         }
     },
+    "SR7VTM": {
+        "UKE_individual_devices": {
+            "number": "DC.WLA.5101.462.2026.4",
+            "valid_to": "2036-09-10",
+            "call_sign": "SR7VTM",
+            "category": "Kategoria5",
+            "transmitter_power": "15",
+            "name_type_station": "CyfrowyPrzemiennik",
+            "emission": "",
+            "input_frequency": "145.05",
+            "output_frequency": "145.65",
+            "station_location": "Tomaszów Mazowiecki"
+        }
+    },
+    "SR9NWS": {
+        "UKE_individual_devices": {
+            "number": "DC.WLA.5101.568.2026.2",
+            "valid_to": "2036-09-16",
+            "call_sign": "SR9NWS",
+            "category": "Kategoria5",
+            "transmitter_power": "15",
+            "name_type_station": "CyfrowaStacjaWezlowa, CyfrowyPrzemiennik, PrzemiennikFMDV",
+            "emission": "",
+            "input_frequency": "5.825, 5.805, 2417, 2357, 434.855, 431.05",
+            "output_frequency": "5.825, 5.805, 2417, 2357, 434.855, 438.65",
+            "station_location": "Nowy S¹cz"
+        }
+    },
     "SR9DHS": {
         "UKE_individual_devices": {
             "number": "DC.WLA.5101.471.2026.9",
@@ -88143,11 +88174,39 @@
             "station_location": "Jastrzêbie Zdrój"
         }
     },
-    "SR5DC": {
+    "SR3V": {
         "UKE_individual_devices": {
-            "number": "DC.WLA.5101.655.2026.6",
-            "valid_to": "2036-09-25",
-            "call_sign": "SR5DC",
+            "number": "DC.WLA.5101.699.2026.2",
+            "valid_to": "2036-10-13",
+            "call_sign": "SR3V",
+            "category": "Kategoria5",
+            "transmitter_power": "15",
+            "name_type_station": "Radiolatarnia",
+            "emission": "",
+            "input_frequency": "145.3375, 433.95",
+            "output_frequency": "145.3375, 433.95",
+            "station_location": "Poznañ"
+        }
+    },
+    "SR5OXO": {
+        "UKE_individual_devices": {
+            "number": "DC.WLA.5101.792.2026.3",
+            "valid_to": "2036-10-01",
+            "call_sign": "SR5OXO",
+            "category": "Kategoria5",
+            "transmitter_power": "15",
+            "name_type_station": "CyfrowaStacjaWezlowa",
+            "emission": "",
+            "input_frequency": "144.86",
+            "output_frequency": "144.86",
+            "station_location": "Warszawa"
+        }
+    },
+    "SR5EDC": {
+        "UKE_individual_devices": {
+            "number": "DC.WLA.5101.892.2026.2",
+            "valid_to": "2036-10-14",
+            "call_sign": "SR5EDC",
             "category": "Kategoria5",
             "transmitter_power": "15",
             "name_type_station": "PrzemiennikFMDV",
@@ -88155,6 +88214,48 @@
             "input_frequency": "431.6875",
             "output_frequency": "439.2875",
             "station_location": "Warszawa"
+        }
+    },
+    "SR5DMO": {
+        "UKE_individual_devices": {
+            "number": "DC.WLA.5101.894.2026.2",
+            "valid_to": "2036-10-14",
+            "call_sign": "SR5DMO",
+            "category": "Kategoria5",
+            "transmitter_power": "15",
+            "name_type_station": "CyfrowyPrzekaznik",
+            "emission": "",
+            "input_frequency": "430",
+            "output_frequency": "430",
+            "station_location": "Warszawa"
+        }
+    },
+    "SR5TMO": {
+        "UKE_individual_devices": {
+            "number": "DC.WLA.5101.895.2026.2",
+            "valid_to": "2036-10-14",
+            "call_sign": "SR5TMO",
+            "category": "Kategoria5",
+            "transmitter_power": "15",
+            "name_type_station": "CyfrowyPrzemiennik",
+            "emission": "",
+            "input_frequency": "430.52",
+            "output_frequency": "438.12",
+            "station_location": "Warszawa"
+        }
+    },
+    "SR9WX": {
+        "UKE_individual_devices": {
+            "number": "DC.WLA.5101.967.2026.4",
+            "valid_to": "2036-10-20",
+            "call_sign": "SR9WX",
+            "category": "Kategoria5",
+            "transmitter_power": "15",
+            "name_type_station": "StacjaPogodowa",
+            "emission": "",
+            "input_frequency": "144.95",
+            "output_frequency": "144.95",
+            "station_location": "wiêtoch³owice"
         }
     },
     "SR9DZB": {
@@ -88197,6 +88298,48 @@
             "input_frequency": "434.855, 432.5, 144.8",
             "output_frequency": "434.855, 432.5, 144.8",
             "station_location": "Poznañ"
+        }
+    },
+    "SR2BBY": {
+        "UKE_individual_devices": {
+            "number": "DC.WLA.5101.1137.2026.3",
+            "valid_to": "2036-11-03",
+            "call_sign": "SR2BBY",
+            "category": "Kategoria5",
+            "transmitter_power": "15",
+            "name_type_station": "CyfrowaStacjaWezlowa",
+            "emission": "",
+            "input_frequency": "144.8625, 434.855, 430.45",
+            "output_frequency": "144.8625, 434.855, 438.05",
+            "station_location": "Jaru¿yn"
+        }
+    },
+    "SR5NXDN": {
+        "UKE_individual_devices": {
+            "number": "DC.WLA.5101.1155.2026.3",
+            "valid_to": "2036-11-04",
+            "call_sign": "SR5NXDN",
+            "category": "Kategoria5",
+            "transmitter_power": "15",
+            "name_type_station": "CyfrowyPrzemiennik",
+            "emission": "",
+            "input_frequency": "144.556",
+            "output_frequency": "144.556",
+            "station_location": "Warszawa"
+        }
+    },
+    "SR2MIC": {
+        "UKE_individual_devices": {
+            "number": "DC.WLA.5101.1306.2026.3",
+            "valid_to": "2036-11-20",
+            "call_sign": "SR2MIC",
+            "category": "Kategoria5",
+            "transmitter_power": "15",
+            "name_type_station": "PrzekaznikAPRS",
+            "emission": "",
+            "input_frequency": "144.8",
+            "output_frequency": "144.8",
+            "station_location": "Gdañsk"
         }
     }
 }

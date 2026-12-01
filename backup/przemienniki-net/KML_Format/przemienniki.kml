@@ -1808,7 +1808,7 @@
      <Point>
       <coordinates>23.135219,53.015542</coordinates>
      </Point>
-     <description><![CDATA[70cm FM repeater<br />Network: Echolink<br />QTH: Juchnowiec<br />Activation: CTCSS (67.0 Hz)<br /><br />More info: <a href='https://przemienniki.net/przemienniki/70cm/SR4BI'>https://przemienniki.net/przemienniki/70cm/SR4BI</a>]]></description>
+     <description><![CDATA[70cm FM+DMR repeater<br />QTH: Juchnowiec<br />Activation: nośną,CTCSS (67.0 Hz)<br /><br />More info: <a href='https://przemienniki.net/przemienniki/70cm/SR4BI'>https://przemienniki.net/przemienniki/70cm/SR4BI</a>]]></description>
     </Placemark>
     <Placemark>
      <name>SR4BIA</name>
@@ -2579,13 +2579,6 @@
       <coordinates>15.564836,51.262989</coordinates>
      </Point>
      <description><![CDATA[70cm FM repeater<br />Network: FM-Link<br />QTH: Boleslawiec<br />Activation: CTCSS (67.0 Hz)<br /><br />More info: <a href='https://przemienniki.net/przemienniki/70cm/SR6C'>https://przemienniki.net/przemienniki/70cm/SR6C</a>]]></description>
-    </Placemark>
-    <Placemark>
-     <name>SR6DA</name>
-     <Point>
-      <coordinates>18.571536,51.077817</coordinates>
-     </Point>
-     <description><![CDATA[70cm FM repeater<br />QTH: Dalachow<br />Activation: nośną<br /><br />More info: <a href='https://przemienniki.net/przemienniki/70cm/SR6DA'>https://przemienniki.net/przemienniki/70cm/SR6DA</a>]]></description>
     </Placemark>
     <Placemark>
      <name>SR6DJG</name>
@@ -3558,7 +3551,7 @@
      <Point>
       <coordinates>23.359536,52.001746</coordinates>
      </Point>
-     <description><![CDATA[70cm DSTAR/DV+DMR+C4FM/Fusion repeater<br />QTH: CHOTYŁÓW<br />Activation: <br /><br />More info: <a href='https://przemienniki.net/przemienniki/70cm/SR8UVC'>https://przemienniki.net/przemienniki/70cm/SR8UVC</a>]]></description>
+     <description><![CDATA[70cm FM+DSTAR/DV+DMR+C4FM/Fusion repeater<br />QTH: CHOTYŁÓW<br />Activation: CTCSS (103.5 Hz)<br /><br />More info: <a href='https://przemienniki.net/przemienniki/70cm/SR8UVC'>https://przemienniki.net/przemienniki/70cm/SR8UVC</a>]]></description>
     </Placemark>
     <Placemark>
      <name>SR8UVL</name>
@@ -4056,6 +4049,13 @@
       <coordinates>20.911473,49.884356</coordinates>
      </Point>
      <description><![CDATA[70cm FM repeater<br />QTH: Gora Wal - Tarnow<br />Activation: ton 1750Hz,CTCSS (103.5 Hz)<br /><br />More info: <a href='https://przemienniki.net/przemienniki/70cm/SR9TB'>https://przemienniki.net/przemienniki/70cm/SR9TB</a>]]></description>
+    </Placemark>
+    <Placemark>
+     <name>SR9TG</name>
+     <Point>
+      <coordinates>18.871422,50.439796</coordinates>
+     </Point>
+     <description><![CDATA[70cm FM repeater<br />Network: Echolink<br />QTH: Tarnowskie Góry<br />Activation: CTCSS (71.9 Hz)<br /><br />More info: <a href='https://przemienniki.net/przemienniki/2m/SR9TG'>https://przemienniki.net/przemienniki/2m/SR9TG</a>]]></description>
     </Placemark>
     <Placemark>
      <name>SR9TM</name>
@@ -4691,13 +4691,6 @@
      <description><![CDATA[2m FM repeater<br />QTH: Dzialoszyn - stacja meteo<br />Activation: ton 1750Hz,CTCSS (77.0 Hz)<br /><br />More info: <a href='https://przemienniki.net/przemienniki/2m/SR6B'>https://przemienniki.net/przemienniki/2m/SR6B</a>]]></description>
     </Placemark>
     <Placemark>
-     <name>SR6DL</name>
-     <Point>
-      <coordinates>18.571192,51.078464</coordinates>
-     </Point>
-     <description><![CDATA[2m FM repeater<br />QTH: Dalachow<br />Activation: nośną<br /><br />More info: <a href='https://przemienniki.net/przemienniki/2m/SR6DL'>https://przemienniki.net/przemienniki/2m/SR6DL</a>]]></description>
-    </Placemark>
-    <Placemark>
      <name>SR6DST</name>
      <Point>
       <coordinates>17.084985,50.770570</coordinates>
@@ -4903,7 +4896,7 @@
     <Placemark>
      <name>SR8R</name>
      <Point>
-      <coordinates>21.978431,50.048852</coordinates>
+      <coordinates>22.298234,50.077909</coordinates>
      </Point>
      <description><![CDATA[2m FM repeater<br />QTH: Rzeszow<br />Activation: CTCSS (71.9 Hz)<br /><br />More info: <a href='https://przemienniki.net/przemienniki/2m/SR8R'>https://przemienniki.net/przemienniki/2m/SR8R</a>]]></description>
     </Placemark>
@@ -5106,7 +5099,7 @@
     <Placemark>
      <name>SR9TG</name>
      <Point>
-      <coordinates>18.875000,50.437500</coordinates>
+      <coordinates>18.871422,50.439796</coordinates>
      </Point>
      <description><![CDATA[2m FM repeater<br />Network: Echolink<br />QTH: Tarnowskie Góry<br />Activation: CTCSS (71.9 Hz)<br /><br />More info: <a href='https://przemienniki.net/przemienniki/2m/SR9TG'>https://przemienniki.net/przemienniki/2m/SR9TG</a>]]></description>
     </Placemark>
@@ -7784,7 +7777,7 @@
      <Point>
       <coordinates>-5.820000,54.620000</coordinates>
      </Point>
-     <description><![CDATA[70cm FM+DSTAR/DV repeater<br />QTH: BELFAST N.I.<br />Activation: nośną<br /><br />More info: <a href='https://przemienniki.net/przemienniki/70cm/GB3UL'>https://przemienniki.net/przemienniki/70cm/GB3UL</a>]]></description>
+     <description><![CDATA[70cm FM+DSTAR/DV repeater<br />QTH: BELFAST N.I.<br />Activation: CTCSS (110.9 Hz)<br /><br />More info: <a href='https://przemienniki.net/przemienniki/70cm/GB3UL'>https://przemienniki.net/przemienniki/70cm/GB3UL</a>]]></description>
     </Placemark>
     <Placemark>
      <name>GB3UO</name>

@@ -5,8 +5,8 @@
         },
         "https://przemienniki.net"
     ],
-    "updated": "2026-11-01 13:16:12",
-    "generated": "2026-11-02 21:24:24",
+    "updated": "2026-11-29 22:16:18",
+    "generated": "2026-12-01 01:04:52",
     "generator": "przemienniki.net v.0.1.0",
     "dictionary": {
         "item": [
@@ -13633,8 +13633,8 @@
         "GB3UL": {
             "qra": "GB3UL",
             "id": "9044163",
-            "hash": "0cfc1d3c429bda77f7b3ebed98030f94",
-            "updated": "2026-06-17 00:37:20",
+            "hash": "86519eab280b75df6cff613d6a391116",
+            "updated": "2026-11-22 21:50:08",
             "statusInt": "1",
             "status": "WORKING",
             "modeInt": "36",
@@ -13655,8 +13655,12 @@
                 "latitude": "54.620000",
                 "longitude": "-5.820000"
             },
-            "activationInt": "4",
-            "activation": "CARRIER",
+            "activationInt": "256",
+            "activation": "CTCSS",
+            "ctcss": {
+                "rx": "110.9",
+                "tx": "110.9"
+            },
             "link": "https://przemienniki.net/przemienniki/70cm/GB3UL",
             "source": "manual"
         },
@@ -60046,13 +60050,16 @@
         "SR4BI": {
             "qra": "SR4BI",
             "id": "9044985",
-            "hash": "c49a566b10e1626ccad0514e2b11f09f",
-            "updated": "2026-07-05 20:47:24",
+            "hash": "735ad7af5d7c88975bae2349c0984142",
+            "updated": "2026-11-10 21:31:49",
             "statusInt": "1",
             "status": "WORKING",
             "licenseExpiryDate": "2028-08-20",
-            "modeInt": "4",
-            "mode": "FM",
+            "modeInt": "1028",
+            "mode": [
+                "FM",
+                "MOTOTRBO"
+            ],
             "bandInt": "16384",
             "band": "70CM",
             "qrg": {
@@ -60066,8 +60073,11 @@
                 "latitude": "53.015542",
                 "longitude": "23.135219"
             },
-            "activationInt": "256",
-            "activation": "CTCSS",
+            "activationInt": "260",
+            "activation": [
+                "CARRIER",
+                "CTCSS"
+            ],
             "ctcss": {
                 "rx": "67.0",
                 "tx": "67.0"
@@ -64609,35 +64619,6 @@
             "link": "https://przemienniki.net/przemienniki/70cm/SR6C",
             "source": "manual"
         },
-        "SR6DA": {
-            "qra": "SR6DA",
-            "id": "9045710",
-            "hash": "6f495d5717ba7db191059d61eb335b3e",
-            "updated": "2026-06-17 00:37:21",
-            "statusInt": "1",
-            "status": "WORKING",
-            "licenseExpiryDate": "2026-06-10",
-            "modeInt": "4",
-            "mode": "FM",
-            "bandInt": "16384",
-            "band": "70CM",
-            "qrg": {
-                "rx": "431.5375",
-                "tx": "439.1375"
-            },
-            "country": "pl",
-            "qth": "Dalachow",
-            "location": {
-                "locator": "JO91GB",
-                "latitude": "51.077817",
-                "longitude": "18.571536"
-            },
-            "activationInt": "4",
-            "activation": "CARRIER",
-            "trxPower": "15",
-            "link": "https://przemienniki.net/przemienniki/70cm/SR6DA",
-            "source": "manual"
-        },
         "SR6DJG": {
             "qra": "SR6DJG",
             "id": "9100060",
@@ -64724,35 +64705,6 @@
                 "tx": "94.8"
             },
             "link": "https://przemienniki.net/przemienniki/70cm/SR6DKL",
-            "source": "manual"
-        },
-        "SR6DL": {
-            "qra": "SR6DL",
-            "id": "9045709",
-            "hash": "7ddb49dbd022ad19e4e4aaeb1e8f3150",
-            "updated": "2026-06-17 00:37:21",
-            "statusInt": "2",
-            "status": "DISABLED",
-            "licenseExpiryDate": "2026-06-10",
-            "modeInt": "4",
-            "mode": "FM",
-            "bandInt": "4096",
-            "band": "2M",
-            "qrg": {
-                "rx": "144.975",
-                "tx": "144.975"
-            },
-            "country": "pl",
-            "qth": "Dalachow",
-            "location": {
-                "locator": "JO91GB",
-                "latitude": "51.078464",
-                "longitude": "18.571192"
-            },
-            "activationInt": "4",
-            "activation": "CARRIER",
-            "trxPower": "15",
-            "link": "https://przemienniki.net/przemienniki/2m/SR6DL",
             "source": "manual"
         },
         "SR6DMO": {
@@ -68393,10 +68345,10 @@
         "SR8AR": {
             "qra": "SR8AR",
             "id": "9044872",
-            "hash": "4e55769540c008e14c7d764493e3186e",
-            "updated": "2026-06-17 00:37:21",
-            "statusInt": "1",
-            "status": "WORKING",
+            "hash": "0bb13517c685146a0d6a96b1031452ae",
+            "updated": "2026-11-22 21:50:35",
+            "statusInt": "2",
+            "status": "DISABLED",
             "licenseExpiryDate": "2027-02-01",
             "modeInt": "4",
             "mode": "FM",
@@ -70082,10 +70034,10 @@
         "SR8R": {
             "qra": "SR8R",
             "id": "2604638",
-            "hash": "bf53d63434d300194580ae92c3cd7200",
-            "updated": "2026-06-17 00:37:21",
-            "statusInt": "1",
-            "status": "WORKING",
+            "hash": "736c02bafda00d3d85f7f45f3eec90b8",
+            "updated": "2026-11-10 21:31:24",
+            "statusInt": "2",
+            "status": "DISABLED",
             "licenseExpiryDate": "2028-05-19",
             "modeInt": "4",
             "mode": "FM",
@@ -70098,9 +70050,9 @@
             "country": "pl",
             "qth": "Rzeszow",
             "location": {
-                "locator": "KO00XB",
-                "latitude": "50.048852",
-                "longitude": "21.978431"
+                "locator": "KO10DB",
+                "latitude": "50.077909",
+                "longitude": "22.298234"
             },
             "activationInt": "256",
             "activation": "CTCSS",
@@ -70664,13 +70616,14 @@
         "SR8UVC": {
             "qra": "SR8UVC",
             "id": "9043542",
-            "hash": "8c4f30938375f011eb3d9026dcdceff2",
-            "updated": "2026-10-25 14:43:23",
+            "hash": "6a798ec776bf5d54f03ba28b9e1307d7",
+            "updated": "2026-11-29 22:15:53",
             "statusInt": "1",
             "status": "WORKING",
             "licenseExpiryDate": "2027-06-15",
-            "modeInt": "5152",
+            "modeInt": "5156",
             "mode": [
+                "FM",
                 "DSTAR",
                 "MOTOTRBO",
                 "C4FM"
@@ -70688,7 +70641,12 @@
                 "latitude": "52.001746",
                 "longitude": "23.359536"
             },
-            "activationInt": "0",
+            "activationInt": "256",
+            "activation": "CTCSS",
+            "ctcss": {
+                "rx": "103.5",
+                "tx": "103.5"
+            },
             "trxPower": "15",
             "link": "https://przemienniki.net/przemienniki/70cm/SR8UVC",
             "source": "manual"
@@ -74011,10 +73969,11 @@
         "SR9TG": {
             "qra": "SR9TG",
             "id": "9044991",
-            "hash": "7ceee5b46332cb4311784030b7d4f3b8",
-            "updated": "2026-07-05 20:47:24",
-            "statusInt": "2",
-            "status": "DISABLED",
+            "hash": "770a52b70ce87317b8c9b5f95f228c73",
+            "updated": "2026-11-29 22:16:18",
+            "statusInt": "1",
+            "status": "WORKING",
+            "licenseExpiryDate": "2036-10-02",
             "modeInt": "4",
             "mode": "FM",
             "bandInt": "4096",
@@ -74027,8 +73986,42 @@
             "qth": "Tarnowskie Góry",
             "location": {
                 "locator": "JO90KK",
-                "latitude": "0.000000",
-                "longitude": "0.000000"
+                "latitude": "50.439796",
+                "longitude": "18.871422"
+            },
+            "activationInt": "256",
+            "activation": "CTCSS",
+            "ctcss": {
+                "rx": "71.9",
+                "tx": "71.9"
+            },
+            "trxPower": "15",
+            "echolink": "213918",
+            "link": "https://przemienniki.net/przemienniki/2m/SR9TG",
+            "source": "manual"
+        },
+        "SR9TG_2": {
+            "qra": "SR9TG",
+            "id": "2009044991",
+            "hash": "770a52b70ce87317b8c9b5f95f228c73",
+            "updated": "2026-11-29 22:16:18",
+            "statusInt": "1",
+            "status": "WORKING",
+            "licenseExpiryDate": "2036-10-02",
+            "modeInt": "4",
+            "mode": "FM",
+            "bandInt": "16384",
+            "band": "70CM",
+            "qrg": {
+                "rx": "431.2375",
+                "tx": "438.8375"
+            },
+            "country": "pl",
+            "qth": "Tarnowskie Góry",
+            "location": {
+                "locator": "JO90KK",
+                "latitude": "50.439796",
+                "longitude": "18.871422"
             },
             "activationInt": "256",
             "activation": "CTCSS",

@@ -11,105 +11,21 @@
         "output_frequency": "438.65",
         "station_location": "Łódź"
     },
-    "SR8X": {
-        "number": "DC.WML.5101.3438.2021.2",
-        "valid_to": "2026-10-24",
-        "call_sign": "SR8X",
-        "category": "Kategoria5",
-        "transmitter_power": "15",
-        "name_type_station": "AnalogowyPrzemiennikFM",
-        "emission": "",
-        "input_frequency": "145.1",
-        "output_frequency": "145.7",
-        "station_location": "Olszowiec"
-    },
     "SR7A": {
-        "number": "DC.WML.5101.3481.2021.2",
-        "valid_to": "2026-12-23",
+        "number": "DC.WLA.5101.1069.2026.6",
+        "valid_to": "2036-12-24",
         "call_sign": "SR7A",
         "category": "Kategoria5",
         "transmitter_power": "5",
         "name_type_station": "PrzemiennikFMDV",
         "emission": "",
-        "input_frequency": "2392.25, 431.375, 433.8, 433.65, 432.5, 144.925, 144.8, 50.7",
-        "output_frequency": "2392.25, 438.975, 433.8, 433.65, 432.5, 144.925, 144.8, 50.7",
+        "input_frequency": "2392.25, 431.375, 434.855, 433.175, 432.5, 433.8, 433.65, 144.925, 144.8, 50.7",
+        "output_frequency": "2392.25, 438.975, 434.855, 433.175, 432.5, 433.8, 433.65, 144.925, 144.8, 50.7",
         "station_location": "Kielce"
     },
-    "SR7LDZ": {
-        "number": "DC.WLA.5101.754.2026.3",
-        "valid_to": "2036-11-17",
-        "call_sign": "SR7LDZ",
-        "category": "Kategoria5",
-        "transmitter_power": "15",
-        "name_type_station": "PrzemiennikFMDV",
-        "emission": "F3E",
-        "input_frequency": "430.75",
-        "output_frequency": "438.35",
-        "station_location": "Łódź"
-    },
-    "SR2J": {
-        "number": "DC.WML.5101.3860.2021.2",
-        "valid_to": "2026-11-16",
-        "call_sign": "SR2J",
-        "category": "Kategoria5",
-        "transmitter_power": "",
-        "name_type_station": "AnalogowyPrzemiennikFM",
-        "emission": "",
-        "input_frequency": "145.15",
-        "output_frequency": "145.75",
-        "station_location": "Jabłowo Pałuckie"
-    },
-    "SR7LDY": {
-        "number": "DC.WML.5101.3893.2021.2",
-        "valid_to": "2026-11-17",
-        "call_sign": "SR7LDY",
-        "category": "Kategoria5",
-        "transmitter_power": "15",
-        "name_type_station": "CyfrowyPrzemiennik",
-        "emission": "",
-        "input_frequency": "145.1375",
-        "output_frequency": "145.7375",
-        "station_location": "Plichtów"
-    },
-    "SR5WD": {
-        "number": "DC.WML.5101.3894.2021.2",
-        "valid_to": "2026-11-17",
-        "call_sign": "SR5WD",
-        "category": "Kategoria5",
-        "transmitter_power": "15",
-        "name_type_station": "PrzemiennikFMDV",
-        "emission": "",
-        "input_frequency": "430.8",
-        "output_frequency": "438.4",
-        "station_location": "Moszna-Parcela"
-    },
-    "SR8DLB": {
-        "number": "DC.WML.5101.3895.2021.2",
-        "valid_to": "2026-11-18",
-        "call_sign": "SR8DLB",
-        "category": "Kategoria5",
-        "transmitter_power": "15",
-        "name_type_station": "PrzekaznikAPRS",
-        "emission": "",
-        "input_frequency": "432.5, 144.8",
-        "output_frequency": "432.5, 144.8",
-        "station_location": "Żuków-Kolonia"
-    },
-    "SR5WOT": {
-        "number": "DC.WML.5101.3896.2021.2",
-        "valid_to": "2026-11-18",
-        "call_sign": "SR5WOT",
-        "category": "Kategoria5",
-        "transmitter_power": "15",
-        "name_type_station": "StacjaPogodowaAPRS",
-        "emission": "",
-        "input_frequency": "144.8",
-        "output_frequency": "144.8",
-        "station_location": "Karczew"
-    },
     "SR2GDD": {
-        "number": "DC.WML.5101.4038.2021.2",
-        "valid_to": "2026-12-24",
+        "number": "DC.WLA.5101.1079.2026.2",
+        "valid_to": "2036-12-25",
         "call_sign": "SR2GDD",
         "category": "Kategoria5",
         "transmitter_power": "15",
@@ -204,8 +120,8 @@
         "station_location": "Pilsko"
     },
     "SR9NRY": {
-        "number": "DC.WML.5101.344.2022.2",
-        "valid_to": "2027-02-07",
+        "number": "DC.WLA.5101.1277.2026.2",
+        "valid_to": "2037-02-08",
         "call_sign": "SR9NRY",
         "category": "Kategoria5",
         "transmitter_power": "15",
@@ -492,15 +408,15 @@
         "station_location": "Bezmiechowa Górna"
     },
     "SR8UVC": {
-        "number": "DC.WML.5101.2695.2022.2",
-        "valid_to": "2027-06-15",
+        "number": "DC.WLA.5101.1283.2026.2",
+        "valid_to": "2032-06-15",
         "call_sign": "SR8UVC",
         "category": "Kategoria5",
         "transmitter_power": "15",
         "name_type_station": "CyfrowyPrzemiennik",
         "emission": "",
-        "input_frequency": "430.95, 431.95",
-        "output_frequency": "438.55, 439.55",
+        "input_frequency": "144.175, 431.95, 430.95",
+        "output_frequency": "145.775, 439.55, 438.55",
         "station_location": "Chotyłów"
     },
     "SR5DMR": {
@@ -2208,7 +2124,7 @@
         "station_location": "Lublin"
     },
     "SR9TZN": {
-        "number": "DC.WLA.5101.459.2026.3",
+        "number": "DC.WLA.5101.1191.2026.3",
         "valid_to": "2029-02-14",
         "call_sign": "SR9TZN",
         "category": "Kategoria5",
@@ -2217,7 +2133,7 @@
         "emission": "",
         "input_frequency": "430.6375",
         "output_frequency": "438.2375",
-        "station_location": "Bielsko-Biała"
+        "station_location": "Mikołów"
     },
     "SR2INO": {
         "number": "DC.WML.5101.870.2024.2",
@@ -2290,18 +2206,6 @@
         "input_frequency": "144.8",
         "output_frequency": "144.8",
         "station_location": "Rzeszów"
-    },
-    "SR1RES": {
-        "number": "DC.WML.5101.5251.2024.2",
-        "valid_to": "2029-09-11",
-        "call_sign": "SR1RES",
-        "category": "Kategoria5",
-        "transmitter_power": "15",
-        "name_type_station": "PrzekaznikAPRS",
-        "emission": "",
-        "input_frequency": "144.8",
-        "output_frequency": "144.8",
-        "station_location": "Resko"
     },
     "SR5ID": {
         "number": "DC.WML.5101.1432.2024.2",
@@ -2855,6 +2759,18 @@
         "output_frequency": "438.9",
         "station_location": "Suwałki"
     },
+    "SR1RES": {
+        "number": "DC.WML.5101.5251.2024.2",
+        "valid_to": "2029-09-11",
+        "call_sign": "SR1RES",
+        "category": "Kategoria5",
+        "transmitter_power": "15",
+        "name_type_station": "PrzekaznikAPRS",
+        "emission": "",
+        "input_frequency": "144.8",
+        "output_frequency": "144.8",
+        "station_location": "Resko"
+    },
     "SR1AD": {
         "number": "DC.WML.5101.5253.2024.2",
         "valid_to": "2029-09-19",
@@ -3202,18 +3118,6 @@
         "input_frequency": "29.2, 434.855, 144.8, 145.2375, 50.54, 432.6",
         "output_frequency": "29.2, 434.855, 144.8, 145.2375, 50.54, 432.6",
         "station_location": "Tyczyn"
-    },
-    "SR8RSC": {
-        "number": "DC.WML.5101.6636.2024.2",
-        "valid_to": "2026-11-18",
-        "call_sign": "SR8RSC",
-        "category": "Kategoria5",
-        "transmitter_power": "15",
-        "name_type_station": "PrzekaznikAPRS, AnalogowyPrzemiennikATV, AnalogowyPrzemiennikFM",
-        "emission": "",
-        "input_frequency": "434.855, 144.8, 431.6785, 145.2875",
-        "output_frequency": "434.855, 144.8, 439.275, 145.2875",
-        "station_location": "Boguchwała"
     },
     "SR2GG": {
         "number": "DC.WML.5101.6639.2024.2",
@@ -5363,6 +5267,30 @@
         "output_frequency": "433.9625",
         "station_location": "Goleniów"
     },
+    "SR7VTM": {
+        "number": "DC.WLA.5101.462.2026.4",
+        "valid_to": "2036-09-10",
+        "call_sign": "SR7VTM",
+        "category": "Kategoria5",
+        "transmitter_power": "15",
+        "name_type_station": "CyfrowyPrzemiennik",
+        "emission": "",
+        "input_frequency": "145.05",
+        "output_frequency": "145.65",
+        "station_location": "Tomaszów Mazowiecki"
+    },
+    "SR9NWS": {
+        "number": "DC.WLA.5101.568.2026.2",
+        "valid_to": "2036-09-16",
+        "call_sign": "SR9NWS",
+        "category": "Kategoria5",
+        "transmitter_power": "15",
+        "name_type_station": "CyfrowaStacjaWezlowa, CyfrowyPrzemiennik, PrzemiennikFMDV",
+        "emission": "",
+        "input_frequency": "5.825, 5.805, 2417, 2357, 434.855, 431.05",
+        "output_frequency": "5.825, 5.805, 2417, 2357, 434.855, 438.65",
+        "station_location": "Nowy Sącz"
+    },
     "SR9DHS": {
         "number": "DC.WLA.5101.471.2026.9",
         "valid_to": "2029-09-15",
@@ -5375,17 +5303,53 @@
         "output_frequency": "144.925",
         "station_location": "Jastrzębie Zdrój"
     },
-    "SR5DC": {
-        "number": "DC.WLA.5101.655.2026.6",
-        "valid_to": "2036-09-25",
-        "call_sign": "SR5DC",
+    "SR6NR": {
+        "number": "DC.WLA.5101.571.2026.2",
+        "valid_to": "2036-09-16",
+        "call_sign": "SR6NR",
         "category": "Kategoria5",
         "transmitter_power": "15",
         "name_type_station": "PrzemiennikFMDV",
         "emission": "",
-        "input_frequency": "431.6875",
-        "output_frequency": "439.2875",
-        "station_location": "Warszawa"
+        "input_frequency": "431.825",
+        "output_frequency": "439.425",
+        "station_location": "Nowa Ruda"
+    },
+    "SR2J": {
+        "number": "DC.WLA.5101.581.2026.4",
+        "valid_to": "2036-11-16",
+        "call_sign": "SR2J",
+        "category": "Kategoria5",
+        "transmitter_power": "15",
+        "name_type_station": "AnalogowyPrzemiennikFM",
+        "emission": "",
+        "input_frequency": "145.0625, 144.9875",
+        "output_frequency": "145.6625, 145.5875",
+        "station_location": "Jabłowo Pałuckie "
+    },
+    "SR3V": {
+        "number": "DC.WLA.5101.699.2026.2",
+        "valid_to": "2036-10-13",
+        "call_sign": "SR3V",
+        "category": "Kategoria5",
+        "transmitter_power": "15",
+        "name_type_station": "Radiolatarnia",
+        "emission": "",
+        "input_frequency": "145.3375, 433.95",
+        "output_frequency": "145.3375, 433.95",
+        "station_location": "Poznań"
+    },
+    "SR7LDZ": {
+        "number": "DC.WLA.5101.754.2026.3",
+        "valid_to": "2036-11-17",
+        "call_sign": "SR7LDZ",
+        "category": "Kategoria5",
+        "transmitter_power": "15",
+        "name_type_station": "PrzemiennikFMDV",
+        "emission": "F3E",
+        "input_frequency": "430.75",
+        "output_frequency": "438.35",
+        "station_location": "Łódź"
     },
     "SR5ZU": {
         "number": "DC.WLA.5101.791.2026.6",
@@ -5399,6 +5363,18 @@
         "output_frequency": "438.7",
         "station_location": "Żuromin"
     },
+    "SR5OXO": {
+        "number": "DC.WLA.5101.792.2026.3",
+        "valid_to": "2036-10-01",
+        "call_sign": "SR5OXO",
+        "category": "Kategoria5",
+        "transmitter_power": "15",
+        "name_type_station": "CyfrowaStacjaWezlowa",
+        "emission": "",
+        "input_frequency": "144.86",
+        "output_frequency": "144.86",
+        "station_location": "Warszawa"
+    },
     "SR9TG": {
         "number": "DC.WLA.5101.799.2026.5",
         "valid_to": "2036-10-02",
@@ -5410,6 +5386,66 @@
         "input_frequency": "145.0125, 431.2375",
         "output_frequency": "438.8375, 145.6125",
         "station_location": "Tarnowskie Góry"
+    },
+    "SR5EDC": {
+        "number": "DC.WLA.5101.892.2026.2",
+        "valid_to": "2036-10-14",
+        "call_sign": "SR5EDC",
+        "category": "Kategoria5",
+        "transmitter_power": "15",
+        "name_type_station": "PrzemiennikFMDV",
+        "emission": "",
+        "input_frequency": "431.6875",
+        "output_frequency": "439.2875",
+        "station_location": "Warszawa"
+    },
+    "SR5DMO": {
+        "number": "DC.WLA.5101.894.2026.2",
+        "valid_to": "2036-10-14",
+        "call_sign": "SR5DMO",
+        "category": "Kategoria5",
+        "transmitter_power": "15",
+        "name_type_station": "CyfrowyPrzekaznik",
+        "emission": "",
+        "input_frequency": "430",
+        "output_frequency": "430",
+        "station_location": "Warszawa"
+    },
+    "SR5TMO": {
+        "number": "DC.WLA.5101.895.2026.2",
+        "valid_to": "2036-10-14",
+        "call_sign": "SR5TMO",
+        "category": "Kategoria5",
+        "transmitter_power": "15",
+        "name_type_station": "CyfrowyPrzemiennik",
+        "emission": "",
+        "input_frequency": "430.52",
+        "output_frequency": "438.12",
+        "station_location": "Warszawa"
+    },
+    "SR9MEZ": {
+        "number": "DC.WLA.5101.924.2026.3",
+        "valid_to": "2036-10-16",
+        "call_sign": "SR9MEZ",
+        "category": "Kategoria5",
+        "transmitter_power": "15",
+        "name_type_station": "PrzemiennikFMDV",
+        "emission": "",
+        "input_frequency": "431.4875, 144.9875",
+        "output_frequency": "439.0875, 145.5875",
+        "station_location": "Kamienica"
+    },
+    "SR9WX": {
+        "number": "DC.WLA.5101.967.2026.4",
+        "valid_to": "2036-10-20",
+        "call_sign": "SR9WX",
+        "category": "Kategoria5",
+        "transmitter_power": "15",
+        "name_type_station": "StacjaPogodowa",
+        "emission": "",
+        "input_frequency": "144.95",
+        "output_frequency": "144.95",
+        "station_location": "Świętochłowice"
     },
     "SR9DZB": {
         "number": "DC.WLA.5101.1018.2026.2",
@@ -5435,6 +5471,18 @@
         "output_frequency": "144.8",
         "station_location": "Olesno"
     },
+    "SR9VO": {
+        "number": "DC.WLA.5101.1054.2026.5",
+        "valid_to": "2036-10-27",
+        "call_sign": "SR9VO",
+        "category": "Kategoria5",
+        "transmitter_power": "15",
+        "name_type_station": "AnalogowyPrzemiennikFM",
+        "emission": "",
+        "input_frequency": "431.475",
+        "output_frequency": "439.075",
+        "station_location": "Tarnów"
+    },
     "SR3DPP": {
         "number": "DC.WLA.5101.1070.2026.2",
         "valid_to": "2036-10-28",
@@ -5446,5 +5494,89 @@
         "input_frequency": "434.855, 432.5, 144.8",
         "output_frequency": "434.855, 432.5, 144.8",
         "station_location": "Poznań"
+    },
+    "SR2BBY": {
+        "number": "DC.WLA.5101.1137.2026.3",
+        "valid_to": "2036-11-03",
+        "call_sign": "SR2BBY",
+        "category": "Kategoria5",
+        "transmitter_power": "15",
+        "name_type_station": "CyfrowaStacjaWezlowa",
+        "emission": "",
+        "input_frequency": "144.8625, 434.855, 430.45",
+        "output_frequency": "144.8625, 434.855, 438.05",
+        "station_location": "Jarużyn"
+    },
+    "SR5NXDN": {
+        "number": "DC.WLA.5101.1155.2026.3",
+        "valid_to": "2036-11-04",
+        "call_sign": "SR5NXDN",
+        "category": "Kategoria5",
+        "transmitter_power": "15",
+        "name_type_station": "CyfrowyPrzemiennik",
+        "emission": "",
+        "input_frequency": "144.556",
+        "output_frequency": "144.556",
+        "station_location": "Warszawa"
+    },
+    "SR1ASR": {
+        "number": "DC.WLA.5101.1161.2026.5",
+        "valid_to": "2036-11-09",
+        "call_sign": "SR1ASR",
+        "category": "Kategoria5",
+        "transmitter_power": "15",
+        "name_type_station": "CyfrowyPrzemiennik",
+        "emission": "",
+        "input_frequency": "431.025",
+        "output_frequency": "438.625",
+        "station_location": "Szczecin"
+    },
+    "SR8JS": {
+        "number": "DC.WLA.5101.1096.2026.4",
+        "valid_to": "2036-11-10",
+        "call_sign": "SR8JS",
+        "category": "Kategoria5",
+        "transmitter_power": "15",
+        "name_type_station": "AnalogowyPrzemiennikFM",
+        "emission": "",
+        "input_frequency": "431.2",
+        "output_frequency": "438.8",
+        "station_location": "Brzyska"
+    },
+    "SR0DZ": {
+        "number": "DC.WLA.5101.1152.2026.5",
+        "valid_to": "2036-11-10",
+        "call_sign": "SR0DZ",
+        "category": "Kategoria5",
+        "transmitter_power": "15",
+        "name_type_station": "PrzekaznikAPRS, AnalogowyPrzemiennikFM",
+        "emission": "",
+        "input_frequency": "431.9375, 144.8",
+        "output_frequency": "439.5375, 144.8",
+        "station_location": "Serock"
+    },
+    "SR5WD": {
+        "number": "DC.WLA.5101.1232.2026.2",
+        "valid_to": "2036-11-18",
+        "call_sign": "SR5WD",
+        "category": "Kategoria5",
+        "transmitter_power": "15",
+        "name_type_station": "PrzemiennikFMDV",
+        "emission": "",
+        "input_frequency": "430.8",
+        "output_frequency": "438.4",
+        "station_location": "Moszna-Parcela"
+    },
+    "SR2MIC": {
+        "number": "DC.WLA.5101.1306.2026.3",
+        "valid_to": "2036-11-20",
+        "call_sign": "SR2MIC",
+        "category": "Kategoria5",
+        "transmitter_power": "15",
+        "name_type_station": "PrzekaznikAPRS",
+        "emission": "",
+        "input_frequency": "144.8",
+        "output_frequency": "144.8",
+        "station_location": "Gdańsk"
     }
 }

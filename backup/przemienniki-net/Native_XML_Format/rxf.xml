@@ -2,8 +2,8 @@
 <rxf version="1.0">
     <link rel="self" href="https://przemienniki.net/export/rxf.xml" type="application/xml"/>
     <link>https://przemienniki.net</link>
-    <updated>2026-11-01 13:16:12</updated>
-    <generated>2026-11-02 21:24:24</generated>
+    <updated>2026-11-29 22:16:18</updated>
+    <generated>2026-12-01 01:04:52</generated>
     <generator>przemienniki.net v.0.1.0</generator>
     <dictionary>
         <item>
@@ -12016,8 +12016,8 @@
         <repeater>
             <qra>GB3UL</qra>
             <id>9044163</id>
-            <hash>0cfc1d3c429bda77f7b3ebed98030f94</hash>
-            <updated>2026-06-17 00:37:20</updated>
+            <hash>86519eab280b75df6cff613d6a391116</hash>
+            <updated>2026-11-22 21:50:08</updated>
             <statusInt>1</statusInt>
             <status>WORKING</status>
             <modeInt>36</modeInt>
@@ -12034,8 +12034,10 @@
                 <latitude>54.620000</latitude>
                 <longitude>-5.820000</longitude>
             </location>
-            <activationInt>4</activationInt>
-            <activation>CARRIER</activation>
+            <activationInt>256</activationInt>
+            <activation>CTCSS</activation>
+            <ctcss type="rx">110.9</ctcss>
+            <ctcss type="tx">110.9</ctcss>
             <link>https://przemienniki.net/przemienniki/70cm/GB3UL</link>
             <source>manual</source>
         </repeater>
@@ -53989,13 +53991,14 @@
         <repeater>
             <qra>SR4BI</qra>
             <id>9044985</id>
-            <hash>c49a566b10e1626ccad0514e2b11f09f</hash>
-            <updated>2026-07-05 20:47:24</updated>
+            <hash>735ad7af5d7c88975bae2349c0984142</hash>
+            <updated>2026-11-10 21:31:49</updated>
             <statusInt>1</statusInt>
             <status>WORKING</status>
             <licenseExpiryDate>2028-08-20</licenseExpiryDate>
-            <modeInt>4</modeInt>
+            <modeInt>1028</modeInt>
             <mode>FM</mode>
+            <mode>MOTOTRBO</mode>
             <bandInt>16384</bandInt>
             <band>70CM</band>
             <qrg type="rx">430.8625</qrg>
@@ -54007,7 +54010,8 @@
                 <latitude>53.015542</latitude>
                 <longitude>23.135219</longitude>
             </location>
-            <activationInt>256</activationInt>
+            <activationInt>260</activationInt>
+            <activation>CARRIER</activation>
             <activation>CTCSS</activation>
             <ctcss type="rx">67.0</ctcss>
             <ctcss type="tx">67.0</ctcss>
@@ -58049,33 +58053,6 @@
             <source>manual</source>
         </repeater>
         <repeater>
-            <qra>SR6DA</qra>
-            <id>9045710</id>
-            <hash>6f495d5717ba7db191059d61eb335b3e</hash>
-            <updated>2026-06-17 00:37:21</updated>
-            <statusInt>1</statusInt>
-            <status>WORKING</status>
-            <licenseExpiryDate>2026-06-10</licenseExpiryDate>
-            <modeInt>4</modeInt>
-            <mode>FM</mode>
-            <bandInt>16384</bandInt>
-            <band>70CM</band>
-            <qrg type="rx">431.5375</qrg>
-            <qrg type="tx">439.1375</qrg>
-            <country>pl</country>
-            <qth><![CDATA[Dalachow]]></qth>
-            <location>
-                <locator>JO91GB</locator>
-                <latitude>51.077817</latitude>
-                <longitude>18.571536</longitude>
-            </location>
-            <activationInt>4</activationInt>
-            <activation>CARRIER</activation>
-            <trxPower>15</trxPower>
-            <link>https://przemienniki.net/przemienniki/70cm/SR6DA</link>
-            <source>manual</source>
-        </repeater>
-        <repeater>
             <qra>SR6DJG</qra>
             <id>9100060</id>
             <hash>78380a7dfbe6389ab93d2de29d12f89f</hash>
@@ -58153,33 +58130,6 @@
             <ctcss type="rx">94.8</ctcss>
             <ctcss type="tx">94.8</ctcss>
             <link>https://przemienniki.net/przemienniki/70cm/SR6DKL</link>
-            <source>manual</source>
-        </repeater>
-        <repeater>
-            <qra>SR6DL</qra>
-            <id>9045709</id>
-            <hash>7ddb49dbd022ad19e4e4aaeb1e8f3150</hash>
-            <updated>2026-06-17 00:37:21</updated>
-            <statusInt>2</statusInt>
-            <status>DISABLED</status>
-            <licenseExpiryDate>2026-06-10</licenseExpiryDate>
-            <modeInt>4</modeInt>
-            <mode>FM</mode>
-            <bandInt>4096</bandInt>
-            <band>2M</band>
-            <qrg type="rx">144.975</qrg>
-            <qrg type="tx">144.975</qrg>
-            <country>pl</country>
-            <qth><![CDATA[Dalachow]]></qth>
-            <location>
-                <locator>JO91GB</locator>
-                <latitude>51.078464</latitude>
-                <longitude>18.571192</longitude>
-            </location>
-            <activationInt>4</activationInt>
-            <activation>CARRIER</activation>
-            <trxPower>15</trxPower>
-            <link>https://przemienniki.net/przemienniki/2m/SR6DL</link>
             <source>manual</source>
         </repeater>
         <repeater>
@@ -61420,10 +61370,10 @@
         <repeater>
             <qra>SR8AR</qra>
             <id>9044872</id>
-            <hash>4e55769540c008e14c7d764493e3186e</hash>
-            <updated>2026-06-17 00:37:21</updated>
-            <statusInt>1</statusInt>
-            <status>WORKING</status>
+            <hash>0bb13517c685146a0d6a96b1031452ae</hash>
+            <updated>2026-11-22 21:50:35</updated>
+            <statusInt>2</statusInt>
+            <status>DISABLED</status>
             <licenseExpiryDate>2027-02-01</licenseExpiryDate>
             <modeInt>4</modeInt>
             <mode>FM</mode>
@@ -62909,10 +62859,10 @@
         <repeater>
             <qra>SR8R</qra>
             <id>2604638</id>
-            <hash>bf53d63434d300194580ae92c3cd7200</hash>
-            <updated>2026-06-17 00:37:21</updated>
-            <statusInt>1</statusInt>
-            <status>WORKING</status>
+            <hash>736c02bafda00d3d85f7f45f3eec90b8</hash>
+            <updated>2026-11-10 21:31:24</updated>
+            <statusInt>2</statusInt>
+            <status>DISABLED</status>
             <licenseExpiryDate>2028-05-19</licenseExpiryDate>
             <modeInt>4</modeInt>
             <mode>FM</mode>
@@ -62923,9 +62873,9 @@
             <country>pl</country>
             <qth><![CDATA[Rzeszow]]></qth>
             <location>
-                <locator>KO00XB</locator>
-                <latitude>50.048852</latitude>
-                <longitude>21.978431</longitude>
+                <locator>KO10DB</locator>
+                <latitude>50.077909</latitude>
+                <longitude>22.298234</longitude>
             </location>
             <activationInt>256</activationInt>
             <activation>CTCSS</activation>
@@ -63419,12 +63369,13 @@
         <repeater>
             <qra>SR8UVC</qra>
             <id>9043542</id>
-            <hash>8c4f30938375f011eb3d9026dcdceff2</hash>
-            <updated>2026-10-25 14:43:23</updated>
+            <hash>6a798ec776bf5d54f03ba28b9e1307d7</hash>
+            <updated>2026-11-29 22:15:53</updated>
             <statusInt>1</statusInt>
             <status>WORKING</status>
             <licenseExpiryDate>2027-06-15</licenseExpiryDate>
-            <modeInt>5152</modeInt>
+            <modeInt>5156</modeInt>
+            <mode>FM</mode>
             <mode>DSTAR</mode>
             <mode>MOTOTRBO</mode>
             <mode>C4FM</mode>
@@ -63439,7 +63390,10 @@
                 <latitude>52.001746</latitude>
                 <longitude>23.359536</longitude>
             </location>
-            <activationInt>0</activationInt>
+            <activationInt>256</activationInt>
+            <activation>CTCSS</activation>
+            <ctcss type="rx">103.5</ctcss>
+            <ctcss type="tx">103.5</ctcss>
             <trxPower>15</trxPower>
             <link>https://przemienniki.net/przemienniki/70cm/SR8UVC</link>
             <source>manual</source>
@@ -66364,10 +66318,11 @@
         <repeater>
             <qra>SR9TG</qra>
             <id>9044991</id>
-            <hash>7ceee5b46332cb4311784030b7d4f3b8</hash>
-            <updated>2026-07-05 20:47:24</updated>
-            <statusInt>2</statusInt>
-            <status>DISABLED</status>
+            <hash>770a52b70ce87317b8c9b5f95f228c73</hash>
+            <updated>2026-11-29 22:16:18</updated>
+            <statusInt>1</statusInt>
+            <status>WORKING</status>
+            <licenseExpiryDate>2036-10-02</licenseExpiryDate>
             <modeInt>4</modeInt>
             <mode>FM</mode>
             <bandInt>4096</bandInt>
@@ -66378,8 +66333,38 @@
             <qth><![CDATA[Tarnowskie Góry]]></qth>
             <location>
                 <locator>JO90KK</locator>
-                <latitude>0.000000</latitude>
-                <longitude>0.000000</longitude>
+                <latitude>50.439796</latitude>
+                <longitude>18.871422</longitude>
+            </location>
+            <activationInt>256</activationInt>
+            <activation>CTCSS</activation>
+            <ctcss type="rx">71.9</ctcss>
+            <ctcss type="tx">71.9</ctcss>
+            <trxPower>15</trxPower>
+            <echolink>213918</echolink>
+            <link>https://przemienniki.net/przemienniki/2m/SR9TG</link>
+            <source>manual</source>
+        </repeater>
+        <repeater>
+            <qra>SR9TG</qra>
+            <id>2009044991</id>
+            <hash>770a52b70ce87317b8c9b5f95f228c73</hash>
+            <updated>2026-11-29 22:16:18</updated>
+            <statusInt>1</statusInt>
+            <status>WORKING</status>
+            <licenseExpiryDate>2036-10-02</licenseExpiryDate>
+            <modeInt>4</modeInt>
+            <mode>FM</mode>
+            <bandInt>16384</bandInt>
+            <band>70CM</band>
+            <qrg type="rx">431.2375</qrg>
+            <qrg type="tx">438.8375</qrg>
+            <country>pl</country>
+            <qth><![CDATA[Tarnowskie Góry]]></qth>
+            <location>
+                <locator>JO90KK</locator>
+                <latitude>50.439796</latitude>
+                <longitude>18.871422</longitude>
             </location>
             <activationInt>256</activationInt>
             <activation>CTCSS</activation>

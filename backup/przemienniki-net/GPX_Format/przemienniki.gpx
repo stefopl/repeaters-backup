@@ -6920,13 +6920,13 @@ More information: https://przemienniki.net/przemienniki/70cm/GB3UB</desc>
 
 QTH: BELFAST N.I.
 Frequency: TX: 433.0500 MHz, RX: 434.6500 MHz
-Activation: nośną
+Activation: CTCSS (110.9 Hz)
 More information: https://przemienniki.net/przemienniki/70cm/GB3UL</cmt>
   <desc>70cm FM+DSTAR/DV repeater
 
 QTH: BELFAST N.I.
 Frequency: TX: 433.0500 MHz, RX: 434.6500 MHz
-Activation: nośną
+Activation: CTCSS (110.9 Hz)
 More information: https://przemienniki.net/przemienniki/70cm/GB3UL</desc>
  </wpt>
  <wpt lat="52.690000" lon="-1.280000">
@@ -31596,19 +31596,17 @@ More information: https://przemienniki.net/przemienniki/70cm/SR4BF</desc>
  </wpt>
  <wpt lat="53.015542" lon="23.135219">
   <name>SR4BI</name>
-  <cmt>70cm FM repeater
+  <cmt>70cm FM+DMR repeater
 
-Network: Echolink
 QTH: Juchnowiec
 Frequency: TX: 438.4625 MHz, RX: 430.8625 MHz
-Activation: CTCSS (67.0 Hz)
+Activation: nośną,CTCSS (67.0 Hz)
 More information: https://przemienniki.net/przemienniki/70cm/SR4BI</cmt>
-  <desc>70cm FM repeater
+  <desc>70cm FM+DMR repeater
 
-Network: Echolink
 QTH: Juchnowiec
 Frequency: TX: 438.4625 MHz, RX: 430.8625 MHz
-Activation: CTCSS (67.0 Hz)
+Activation: nośną,CTCSS (67.0 Hz)
 More information: https://przemienniki.net/przemienniki/70cm/SR4BI</desc>
  </wpt>
  <wpt lat="53.107935" lon="23.184082">
@@ -33897,21 +33895,6 @@ Frequency: TX: 439.2500 MHz, RX: 431.6500 MHz
 Activation: CTCSS (67.0 Hz)
 More information: https://przemienniki.net/przemienniki/70cm/SR6C</desc>
  </wpt>
- <wpt lat="51.077817" lon="18.571536">
-  <name>SR6DA</name>
-  <cmt>70cm FM repeater
-
-QTH: Dalachow
-Frequency: TX: 439.1375 MHz, RX: 431.5375 MHz
-Activation: nośną
-More information: https://przemienniki.net/przemienniki/70cm/SR6DA</cmt>
-  <desc>70cm FM repeater
-
-QTH: Dalachow
-Frequency: TX: 439.1375 MHz, RX: 431.5375 MHz
-Activation: nośną
-More information: https://przemienniki.net/przemienniki/70cm/SR6DA</desc>
- </wpt>
  <wpt lat="50.944061" lon="15.762719">
   <name>SR6DJG</name>
   <cmt>70cm DMR repeater
@@ -33958,21 +33941,6 @@ QTH: Klodzko
 Frequency: TX: 439.4750 MHz, RX: 431.8750 MHz
 Activation: CTCSS (94.8 Hz)
 More information: https://przemienniki.net/przemienniki/70cm/SR6DKL</desc>
- </wpt>
- <wpt lat="51.078464" lon="18.571192">
-  <name>SR6DL</name>
-  <cmt>2m FM repeater
-
-QTH: Dalachow
-Frequency: TX: 144.9750 MHz, RX: 144.9750 MHz
-Activation: nośną
-More information: https://przemienniki.net/przemienniki/2m/SR6DL</cmt>
-  <desc>2m FM repeater
-
-QTH: Dalachow
-Frequency: TX: 144.9750 MHz, RX: 144.9750 MHz
-Activation: nośną
-More information: https://przemienniki.net/przemienniki/2m/SR6DL</desc>
  </wpt>
  <wpt lat="50.937516" lon="17.291676">
   <name>SR6DMO</name>
@@ -36643,7 +36611,7 @@ Frequency: TX: 438.8500 MHz, RX: 431.2500 MHz
 Activation: CTCSS (118.8 Hz)
 More information: https://przemienniki.net/przemienniki/70cm/SR8PU</desc>
  </wpt>
- <wpt lat="50.048852" lon="21.978431">
+ <wpt lat="50.077909" lon="22.298234">
   <name>SR8R</name>
   <cmt>2m FM repeater
 
@@ -36931,17 +36899,17 @@ More information: https://przemienniki.net/przemienniki/70cm/SR8UVB</desc>
  </wpt>
  <wpt lat="52.001746" lon="23.359536">
   <name>SR8UVC</name>
-  <cmt>70cm DSTAR/DV+DMR+C4FM/Fusion repeater
+  <cmt>70cm FM+DSTAR/DV+DMR+C4FM/Fusion repeater
 
 QTH: CHOTYŁÓW
 Frequency: TX: 439.5500 MHz, RX: 431.9500 MHz
-Activation: 
+Activation: CTCSS (103.5 Hz)
 More information: https://przemienniki.net/przemienniki/70cm/SR8UVC</cmt>
-  <desc>70cm DSTAR/DV+DMR+C4FM/Fusion repeater
+  <desc>70cm FM+DSTAR/DV+DMR+C4FM/Fusion repeater
 
 QTH: CHOTYŁÓW
 Frequency: TX: 439.5500 MHz, RX: 431.9500 MHz
-Activation: 
+Activation: CTCSS (103.5 Hz)
 More information: https://przemienniki.net/przemienniki/70cm/SR8UVC</desc>
  </wpt>
  <wpt lat="51.225671" lon="22.623193">
@@ -38598,7 +38566,7 @@ Frequency: TX: 438.7750 MHz, RX: 431.1750 MHz
 Activation: ton 1750Hz,CTCSS (103.5 Hz)
 More information: https://przemienniki.net/przemienniki/70cm/SR9TB</desc>
  </wpt>
- <wpt lat="50.437500" lon="18.875000">
+ <wpt lat="50.439796" lon="18.871422">
   <name>SR9TG</name>
   <cmt>2m FM repeater
 
@@ -38612,6 +38580,23 @@ More information: https://przemienniki.net/przemienniki/2m/SR9TG</cmt>
 Network: Echolink
 QTH: Tarnowskie Góry
 Frequency: TX: 145.6125 MHz, RX: 145.0125 MHz
+Activation: CTCSS (71.9 Hz)
+More information: https://przemienniki.net/przemienniki/2m/SR9TG</desc>
+ </wpt>
+ <wpt lat="50.439796" lon="18.871422">
+  <name>SR9TG</name>
+  <cmt>70cm FM repeater
+
+Network: Echolink
+QTH: Tarnowskie Góry
+Frequency: TX: 438.8375 MHz, RX: 431.2375 MHz
+Activation: CTCSS (71.9 Hz)
+More information: https://przemienniki.net/przemienniki/2m/SR9TG</cmt>
+  <desc>70cm FM repeater
+
+Network: Echolink
+QTH: Tarnowskie Góry
+Frequency: TX: 438.8375 MHz, RX: 431.2375 MHz
 Activation: CTCSS (71.9 Hz)
 More information: https://przemienniki.net/przemienniki/2m/SR9TG</desc>
  </wpt>
