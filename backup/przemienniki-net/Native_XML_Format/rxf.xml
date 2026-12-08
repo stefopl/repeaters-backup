@@ -2,8 +2,8 @@
 <rxf version="1.0">
     <link rel="self" href="https://przemienniki.net/export/rxf.xml" type="application/xml"/>
     <link>https://przemienniki.net</link>
-    <updated>2026-11-29 22:16:18</updated>
-    <generated>2026-12-01 01:04:52</generated>
+    <updated>2026-12-01 20:11:12</updated>
+    <generated>2026-12-08 01:57:59</generated>
     <generator>przemienniki.net v.0.1.0</generator>
     <dictionary>
         <item>
@@ -63370,7 +63370,7 @@
             <qra>SR8UVC</qra>
             <id>9043542</id>
             <hash>6a798ec776bf5d54f03ba28b9e1307d7</hash>
-            <updated>2026-11-29 22:15:53</updated>
+            <updated>2026-12-01 20:11:12</updated>
             <statusInt>1</statusInt>
             <status>WORKING</status>
             <licenseExpiryDate>2027-06-15</licenseExpiryDate>
@@ -63392,7 +63392,6 @@
             </location>
             <activationInt>256</activationInt>
             <activation>CTCSS</activation>
-            <ctcss type="rx">103.5</ctcss>
             <ctcss type="tx">103.5</ctcss>
             <trxPower>15</trxPower>
             <link>https://przemienniki.net/przemienniki/70cm/SR8UVC</link>

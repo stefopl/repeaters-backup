@@ -1860,7 +1860,7 @@ Channel Number,Receive Frequency,Transmit Frequency,Offset Frequency,Offset Dire
 1859,145.3375,145.3375,0.000000,Plus,FM,SR8TPM,On,Tone,71.9 Hz,71.9 Hz,023,023,Off,12.5 kHz,Off,Off,,Off,
 1860,29.69,29.59,0.100000,Minus,FM,SR8TR,On,None,88.5 Hz,88.5 Hz,023,023,Off,12.5 kHz,Off,Off,,Off,
 1861,145.6875,145.0875,0.600000,Minus,FM,SR8U,On,None,88.5 Hz,88.5 Hz,023,023,Off,12.5 kHz,Off,Off,,Off,
-1862,439.55,431.95,7.600000,Minus,FM,SR8UVC,On,Tone,103.5 Hz,103.5 Hz,023,023,Off,12.5 kHz,Off,Off,,Off,
+1862,439.55,431.95,7.600000,Minus,FM,SR8UVC,On,Tone, Hz,103.5 Hz,023,023,Off,12.5 kHz,Off,Off,,Off,
 1863,145.6125,145.0125,0.600000,Minus,FM,SR8V,On,Tone,103.5 Hz,88.5 Hz,023,023,Off,12.5 kHz,Off,Off,,Off,
 1864,438.975,431.375,7.600000,Minus,FM,SR8WD,On,Tone,103.5 Hz,103.5 Hz,023,023,Off,12.5 kHz,Off,Off,,Off,
 1865,145.7,145.1,0.600000,Minus,FM,SR8X,On,Tone,118.8 Hz,118.8 Hz,023,023,Off,12.5 kHz,Off,Off,,Off,

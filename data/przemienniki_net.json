@@ -5,8 +5,8 @@
         },
         "https://przemienniki.net"
     ],
-    "updated": "2026-11-29 22:16:18",
-    "generated": "2026-12-01 01:04:52",
+    "updated": "2026-12-01 20:11:12",
+    "generated": "2026-12-08 01:57:59",
     "generator": "przemienniki.net v.0.1.0",
     "dictionary": {
         "item": [
@@ -70617,7 +70617,7 @@
             "qra": "SR8UVC",
             "id": "9043542",
             "hash": "6a798ec776bf5d54f03ba28b9e1307d7",
-            "updated": "2026-11-29 22:15:53",
+            "updated": "2026-12-01 20:11:12",
             "statusInt": "1",
             "status": "WORKING",
             "licenseExpiryDate": "2027-06-15",
@@ -70644,7 +70644,6 @@
             "activationInt": "256",
             "activation": "CTCSS",
             "ctcss": {
-                "rx": "103.5",
                 "tx": "103.5"
             },
             "trxPower": "15",
