@@ -2189,6 +2189,13 @@
      <description><![CDATA[70cm Tetra repeater<br />Network: FM-Poland<br />QTH: Warszawa<br />Activation: nośną<br /><br />More info: <a href='https://przemienniki.net/przemienniki/70cm/SR5AWK'>https://przemienniki.net/przemienniki/70cm/SR5AWK</a>]]></description>
     </Placemark>
     <Placemark>
+     <name>SR5CBA</name>
+     <Point>
+      <coordinates>21.005816,52.206568</coordinates>
+     </Point>
+     <description><![CDATA[70cm FM repeater<br />QTH: Warszawa<br />Activation: CTCSS (127.3 Hz)<br /><br />More info: <a href='https://przemienniki.net/przemienniki/70cm/SR5CBA'>https://przemienniki.net/przemienniki/70cm/SR5CBA</a>]]></description>
+    </Placemark>
+    <Placemark>
      <name>SR5CI</name>
      <Point>
       <coordinates>20.602777,52.884450</coordinates>
@@ -2928,7 +2935,7 @@
      <Point>
       <coordinates>18.819980,52.009640</coordinates>
      </Point>
-     <description><![CDATA[70cm FM repeater<br />Network: FM-Link<br />QTH: Wielenin<br />Activation: CTCSS (88.5 Hz)<br /><br />More info: <a href='https://przemienniki.net/przemienniki/70cm/SR7KFX'>https://przemienniki.net/przemienniki/70cm/SR7KFX</a>]]></description>
+     <description><![CDATA[70cm FM repeater<br />Network: FM-Poland<br />QTH: Wielenin<br />Activation: CTCSS (88.5 Hz)<br /><br />More info: <a href='https://przemienniki.net/przemienniki/70cm/SR7KFX'>https://przemienniki.net/przemienniki/70cm/SR7KFX</a>]]></description>
     </Placemark>
     <Placemark>
      <name>SR7KI</name>

@@ -2,8 +2,8 @@
 <rxf version="1.0">
     <link rel="self" href="https://przemienniki.net/export/rxf.xml" type="application/xml"/>
     <link>https://przemienniki.net</link>
-    <updated>2026-12-01 20:11:12</updated>
-    <generated>2026-12-08 01:57:59</generated>
+    <updated>2026-12-10 10:33:23</updated>
+    <generated>2026-12-13 22:00:17</generated>
     <generator>przemienniki.net v.0.1.0</generator>
     <dictionary>
         <item>
@@ -55927,6 +55927,35 @@
             <source>manual</source>
         </repeater>
         <repeater>
+            <qra>SR5CBA</qra>
+            <id>-17</id>
+            <hash>a362485a919b1658bff781c704b2fcf6</hash>
+            <updated>2026-12-08 09:36:01</updated>
+            <statusInt>1</statusInt>
+            <status>WORKING</status>
+            <licenseExpiryDate>2036-11-27</licenseExpiryDate>
+            <modeInt>4</modeInt>
+            <mode>FM</mode>
+            <bandInt>16384</bandInt>
+            <band>70CM</band>
+            <qrg type="rx">431.125</qrg>
+            <qrg type="tx">438.725</qrg>
+            <country>pl</country>
+            <qth><![CDATA[Warszawa]]></qth>
+            <location>
+                <locator>KO02ME</locator>
+                <latitude>52.206568</latitude>
+                <longitude>21.005816</longitude>
+            </location>
+            <activationInt>256</activationInt>
+            <activation>CTCSS</activation>
+            <ctcss type="rx">127.3</ctcss>
+            <ctcss type="tx">127.3</ctcss>
+            <trxPower>15</trxPower>
+            <link>https://przemienniki.net/przemienniki/70cm/SR5CBA</link>
+            <source>manual</source>
+        </repeater>
+        <repeater>
             <qra>SR5CI</qra>
             <id>9045154</id>
             <hash>a0282a0ab478ac000419ea9c66a82fee</hash>
@@ -59873,8 +59902,8 @@
         <repeater>
             <qra>SR7KFX</qra>
             <id>9100047</id>
-            <hash>db8d47b79847fb6dddb2798d125f6ff8</hash>
-            <updated>2026-07-05 20:47:24</updated>
+            <hash>797e27a20169857603f8c17e3ba769a0</hash>
+            <updated>2026-12-10 10:33:23</updated>
             <statusInt>1</statusInt>
             <status>WORKING</status>
             <licenseExpiryDate>2029-11-26</licenseExpiryDate>
@@ -63983,10 +64012,10 @@
         <repeater>
             <qra>SR9C</qra>
             <id>7236087</id>
-            <hash>abd982b8444a1308224ee225c223f04c</hash>
-            <updated>2026-07-08 10:28:04</updated>
-            <statusInt>1</statusInt>
-            <status>WORKING</status>
+            <hash>853d25f5499a41fe2133b921a88561ab</hash>
+            <updated>2026-12-10 10:33:14</updated>
+            <statusInt>2</statusInt>
+            <status>DISABLED</status>
             <licenseExpiryDate>2031-03-18</licenseExpiryDate>
             <modeInt>4</modeInt>
             <mode>FM</mode>

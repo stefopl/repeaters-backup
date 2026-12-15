@@ -5,8 +5,8 @@
         },
         "https://przemienniki.net"
     ],
-    "updated": "2026-12-01 20:11:12",
-    "generated": "2026-12-08 01:57:59",
+    "updated": "2026-12-10 10:33:23",
+    "generated": "2026-12-13 22:00:17",
     "generator": "przemienniki.net v.0.1.0",
     "dictionary": {
         "item": [
@@ -62231,6 +62231,39 @@
             "link": "https://przemienniki.net/przemienniki/70cm/SR5AWK",
             "source": "manual"
         },
+        "SR5CBA": {
+            "qra": "SR5CBA",
+            "id": "-17",
+            "hash": "a362485a919b1658bff781c704b2fcf6",
+            "updated": "2026-12-08 09:36:01",
+            "statusInt": "1",
+            "status": "WORKING",
+            "licenseExpiryDate": "2036-11-27",
+            "modeInt": "4",
+            "mode": "FM",
+            "bandInt": "16384",
+            "band": "70CM",
+            "qrg": {
+                "rx": "431.125",
+                "tx": "438.725"
+            },
+            "country": "pl",
+            "qth": "Warszawa",
+            "location": {
+                "locator": "KO02ME",
+                "latitude": "52.206568",
+                "longitude": "21.005816"
+            },
+            "activationInt": "256",
+            "activation": "CTCSS",
+            "ctcss": {
+                "rx": "127.3",
+                "tx": "127.3"
+            },
+            "trxPower": "15",
+            "link": "https://przemienniki.net/przemienniki/70cm/SR5CBA",
+            "source": "manual"
+        },
         "SR5CI": {
             "qra": "SR5CI",
             "id": "9045154",
@@ -66672,8 +66705,8 @@
         "SR7KFX": {
             "qra": "SR7KFX",
             "id": "9100047",
-            "hash": "db8d47b79847fb6dddb2798d125f6ff8",
-            "updated": "2026-07-05 20:47:24",
+            "hash": "797e27a20169857603f8c17e3ba769a0",
+            "updated": "2026-12-10 10:33:23",
             "statusInt": "1",
             "status": "WORKING",
             "licenseExpiryDate": "2029-11-26",
@@ -71318,10 +71351,10 @@
         "SR9C": {
             "qra": "SR9C",
             "id": "7236087",
-            "hash": "abd982b8444a1308224ee225c223f04c",
-            "updated": "2026-07-08 10:28:04",
-            "statusInt": "1",
-            "status": "WORKING",
+            "hash": "853d25f5499a41fe2133b921a88561ab",
+            "updated": "2026-12-10 10:33:14",
+            "statusInt": "2",
+            "status": "DISABLED",
             "licenseExpiryDate": "2031-03-18",
             "modeInt": "4",
             "mode": "FM",

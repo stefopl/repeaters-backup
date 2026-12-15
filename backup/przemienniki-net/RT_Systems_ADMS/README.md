@@ -1,4 +1,4 @@
 # Backup of: RT Systems ADMS
 
-**Backup Date**: 2026-12-08 01:58:02
+**Backup Date**: 2026-12-15 09:29:40
 **Link**: [RT Systems ADMS](https://przemienniki.net/export/adms.csv)

@@ -32697,6 +32697,21 @@ Frequency: TX: 431.6125 MHz, RX: 431.6125 MHz
 Activation: nośną
 More information: https://przemienniki.net/przemienniki/70cm/SR5AWK</desc>
  </wpt>
+ <wpt lat="52.206568" lon="21.005816">
+  <name>SR5CBA</name>
+  <cmt>70cm FM repeater
+
+QTH: Warszawa
+Frequency: TX: 438.7250 MHz, RX: 431.1250 MHz
+Activation: CTCSS (127.3 Hz)
+More information: https://przemienniki.net/przemienniki/70cm/SR5CBA</cmt>
+  <desc>70cm FM repeater
+
+QTH: Warszawa
+Frequency: TX: 438.7250 MHz, RX: 431.1250 MHz
+Activation: CTCSS (127.3 Hz)
+More information: https://przemienniki.net/przemienniki/70cm/SR5CBA</desc>
+ </wpt>
  <wpt lat="52.884450" lon="20.602777">
   <name>SR5CI</name>
   <cmt>70cm FM repeater
@@ -34926,14 +34941,14 @@ More information: https://przemienniki.net/przemienniki/2m/SR7HYT</desc>
   <name>SR7KFX</name>
   <cmt>70cm FM repeater
 
-Network: FM-Link
+Network: FM-Poland
 QTH: Wielenin
 Frequency: TX: 438.2625 MHz, RX: 430.6625 MHz
 Activation: CTCSS (88.5 Hz)
 More information: https://przemienniki.net/przemienniki/70cm/SR7KFX</cmt>
   <desc>70cm FM repeater
 
-Network: FM-Link
+Network: FM-Poland
 QTH: Wielenin
 Frequency: TX: 438.2625 MHz, RX: 430.6625 MHz
 Activation: CTCSS (88.5 Hz)
